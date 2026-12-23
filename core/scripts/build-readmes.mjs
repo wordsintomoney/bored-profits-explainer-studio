@@ -16,7 +16,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "../..");
 const PAGES_ASSET_BASE = "https://doorlessai.github.io/explainer-video";
 
-const INSTALL_SLUG = "wordsintomoney/explainer-studio";
+const INSTALL_SLUG = "wordsintomoney/bored-profits-explainer-studio";
 const EDITION_INTRO = `# Explainer Studio, Cambridge Jenkins IV's edition
 This is my version of explainer-video by Crazy Mei (https://github.com/doorlessai/explainer-video), released under the MIT license. My edition adds a mandatory narration sync check so the voice always lines up with the scenes. FREE to use and share.
 The visual styles are inspired by the named YouTube channels. Neither I nor this project is affiliated with or endorsed by those channels.

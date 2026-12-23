@@ -7,7 +7,7 @@
 **YouTube の人気 3D・アニメーションチャンネル 100+ の映像表現をコードだけで再現。AI 生成費用は $0。**
 
 <p align="center">
-  <a href="https://github.com/wordsintomoney/explainer-studio/stargazers"><img src="https://img.shields.io/github/stars/wordsintomoney/explainer-studio?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="https://github.com/wordsintomoney/bored-profits-explainer-studio/stargazers"><img src="https://img.shields.io/github/stars/wordsintomoney/bored-profits-explainer-studio?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>
@@ -150,13 +150,13 @@ Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, an
 以下の1文をエージェントに送信：
 
 ```text
-https://github.com/wordsintomoney/explainer-studio をクローンして npm install を実行し、skills/explainer-video/SKILL.md を読み込んでください。
+https://github.com/wordsintomoney/bored-profits-explainer-studio をクローンして npm install を実行し、skills/explainer-video/SKILL.md を読み込んでください。
 ```
 
 または [skills.sh](https://skills.sh) で1行インストール：
 
 ```bash
-npx skills add wordsintomoney/explainer-studio
+npx skills add wordsintomoney/bored-profits-explainer-studio
 ```
 
 ### 2. 作りたい映像を自然言語で指示
@@ -178,11 +178,11 @@ explainer-video でこのプロジェクトの主な特徴を読み取り、saas
 
 ```bash
 # One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
-npx skills add wordsintomoney/explainer-studio
+npx skills add wordsintomoney/bored-profits-explainer-studio
 
 # Or manual full-engine clone
-git clone https://github.com/wordsintomoney/explainer-studio.git
-cd explainer-studio
+git clone https://github.com/wordsintomoney/bored-profits-explainer-studio.git
+cd bored-profits-explainer-studio
 npm install
 
 # Google Antigravity (loads Skill + Explainer Studio side-pane + director agent)

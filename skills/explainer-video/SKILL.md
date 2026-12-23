@@ -21,12 +21,12 @@ For a standalone thumbnail, skip the video workflow. For video plus cover, use t
 ### Step 1 · Resolve Engine Root, Pick Style & Aspect Ratio
 1. Resolve `$EXPLAINER_ROOT` (the engine directory containing `core/runtime/stage.js`, `styles/`, and `node_modules/three`):
    - Check `../../` relative to this `SKILL.md` first (full repository clone), then check `$HOME/.cache/doorlessai/explainer-video`.
-   - If neither directory contains `core/runtime/stage.js` and `node_modules/three` (for example, when installed standalone via `npx skills add wordsintomoney/explainer-studio`), bootstrap the local 3D engine once:
+   - If neither directory contains `core/runtime/stage.js` and `node_modules/three` (for example, when installed standalone via `npx skills add wordsintomoney/bored-profits-explainer-studio`), bootstrap the local 3D engine once:
 
 ```bash
 mkdir -p "$HOME/.cache/doorlessai"
 if [ ! -d "$HOME/.cache/doorlessai/explainer-video/.git" ]; then
-  git clone --depth 1 https://github.com/wordsintomoney/explainer-studio.git "$HOME/.cache/doorlessai/explainer-video"
+  git clone --depth 1 https://github.com/wordsintomoney/bored-profits-explainer-studio.git "$HOME/.cache/doorlessai/explainer-video"
 fi
 npm --prefix "$HOME/.cache/doorlessai/explainer-video" install
 ```

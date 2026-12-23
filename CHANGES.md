@@ -23,8 +23,8 @@ Explainer Studio is Cambridge Jenkins IV's edition of [explainer-video](https://
 - `docs/index.html` and `core/scripts/build-gallery.mjs`: the original author's Telegram, X and stickman project links on the gallery page.
 
 ## Updated
-- Translated READMEs and the gallery page: install steps and GitHub links now point to `wordsintomoney/explainer-studio`.
+- Translated READMEs and the gallery page: install steps and GitHub links now point to `wordsintomoney/bored-profits-explainer-studio`.
 - All READMEs: the GitHub star badge shows this repo's count.
 - `core/scripts/build-readmes.mjs`: regenerating the READMEs now keeps this edition's introduction and install links.
 - `core/tests/run-all-tests.mjs`: tests that required the sponsor links now check that they are gone, that the ad slot exists and that Step 4b is in place. The `README.md` install check expects this repo. The repo-owner check expects `wordsintomoney`.
-- `README.md` and `skills/explainer-video/SKILL.md`: install steps (`git clone`, `npx skills add` and the install prompt) now point to `wordsintomoney/explainer-studio`. The manual setup's `cd` folder name changed to match.
+- `README.md` and `skills/explainer-video/SKILL.md`: install steps (`git clone`, `npx skills add` and the install prompt) now point to `wordsintomoney/bored-profits-explainer-studio`. The manual setup's `cd` folder name changed to match.

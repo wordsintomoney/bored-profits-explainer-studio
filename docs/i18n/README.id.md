@@ -7,7 +7,7 @@
 **Tiru gaya 100+ channel YouTube ikonik di bidang 3D dan animasi hanya dengan kode. Biaya pembuatan gambar dan video dengan AI sebesar $0.**
 
 <p align="center">
-  <a href="https://github.com/wordsintomoney/explainer-studio/stargazers"><img src="https://img.shields.io/github/stars/wordsintomoney/explainer-studio?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="https://github.com/wordsintomoney/bored-profits-explainer-studio/stargazers"><img src="https://img.shields.io/github/stars/wordsintomoney/bored-profits-explainer-studio?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>
@@ -150,13 +150,13 @@ Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, an
 Kirim pesan ini ke agen Anda:
 
 ```text
-Instal https://github.com/wordsintomoney/explainer-studio — clone repo, jalankan npm install, hubungkan skills/explainer-video, lalu baca SKILL.md.
+Instal https://github.com/wordsintomoney/bored-profits-explainer-studio — clone repo, jalankan npm install, hubungkan skills/explainer-video, lalu baca SKILL.md.
 ```
 
 Atau instal dalam satu perintah melalui [skills.sh](https://skills.sh):
 
 ```bash
-npx skills add wordsintomoney/explainer-studio
+npx skills add wordsintomoney/bored-profits-explainer-studio
 ```
 
 ### 2. Jelaskan video yang Anda inginkan
@@ -178,11 +178,11 @@ Gunakan explainer-video untuk membaca keunggulan utama proyek saya dan buat vide
 
 ```bash
 # One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
-npx skills add wordsintomoney/explainer-studio
+npx skills add wordsintomoney/bored-profits-explainer-studio
 
 # Or manual full-engine clone
-git clone https://github.com/wordsintomoney/explainer-studio.git
-cd explainer-studio
+git clone https://github.com/wordsintomoney/bored-profits-explainer-studio.git
+cd bored-profits-explainer-studio
 npm install
 
 # Google Antigravity (loads Skill + Explainer Studio side-pane + director agent)

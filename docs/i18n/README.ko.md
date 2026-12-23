@@ -7,7 +7,7 @@
 **인기 YouTube 3D 및 애니메이션 채널 100+곳의 스타일을 코드만으로 재현하세요. AI 생성 비용은 $0입니다.**
 
 <p align="center">
-  <a href="https://github.com/wordsintomoney/explainer-studio/stargazers"><img src="https://img.shields.io/github/stars/wordsintomoney/explainer-studio?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="https://github.com/wordsintomoney/bored-profits-explainer-studio/stargazers"><img src="https://img.shields.io/github/stars/wordsintomoney/bored-profits-explainer-studio?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>
@@ -150,13 +150,13 @@ Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, an
 아래 메시지를 에이전트에게 전송하세요:
 
 ```text
-https://github.com/wordsintomoney/explainer-studio 저장소를 클론하고 npm install 실행 후 skills/explainer-video/SKILL.md 를 읽어줘.
+https://github.com/wordsintomoney/bored-profits-explainer-studio 저장소를 클론하고 npm install 실행 후 skills/explainer-video/SKILL.md 를 읽어줘.
 ```
 
 또는 [skills.sh](https://skills.sh)로 명령어 한 줄 설치:
 
 ```bash
-npx skills add wordsintomoney/explainer-studio
+npx skills add wordsintomoney/bored-profits-explainer-studio
 ```
 
 ### 2. 원하는 영상을 자연어로 설명
@@ -178,11 +178,11 @@ explainer-video로 내 프로젝트의 핵심 특징을 읽고 saas-spatial-tour
 
 ```bash
 # One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
-npx skills add wordsintomoney/explainer-studio
+npx skills add wordsintomoney/bored-profits-explainer-studio
 
 # Or manual full-engine clone
-git clone https://github.com/wordsintomoney/explainer-studio.git
-cd explainer-studio
+git clone https://github.com/wordsintomoney/bored-profits-explainer-studio.git
+cd bored-profits-explainer-studio
 npm install
 
 # Google Antigravity (loads Skill + Explainer Studio side-pane + director agent)
