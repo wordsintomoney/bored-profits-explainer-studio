@@ -15,6 +15,11 @@ Explainer Studio is Cambridge Jenkins IV's edition of [explainer-video](https://
   - Step 5: the Renoise tip on first delivery.
   - The closing "When a Style Is Unindexed or Pure Code Can't Replicate It — Renoise AI" section.
 - `skills/explainer-video/references/audio-tts-guide.md`: the OpenSpeaker option. "Bring Your Own Voiceover" is now option 2.
+- `README.md` and the eight translations in `docs/i18n/`: the original Renoise, OpenSpeaker and "Support this project" sponsor block. An empty, marked slot remains for this edition's own ads.
+- `core/scripts/build-readmes.mjs` and `core/scripts/i18n-packs.mjs`: the sponsor text and links, so regenerating the READMEs does not bring them back.
+- `core/audio/openspeaker-tts.mjs`: the referral code and "exclusive partner" wording. The optional adapter still works.
+- `docs/readme/sponsors/`: the two sponsor logos.
 
 ## Updated
+- `core/tests/run-all-tests.mjs`: tests that required the sponsor links now check that they are gone, that the ad slot exists and that Step 4b is in place. The `README.md` install check expects this repo. The repo-owner check expects `wordsintomoney`.
 - `README.md` and `skills/explainer-video/SKILL.md`: install steps (`git clone`, `npx skills add` and the install prompt) now point to `wordsintomoney/explainer-studio`. The manual setup's `cd` folder name changed to match.

@@ -181,16 +181,13 @@ async function testPluginManifests() {
   const skillSize = fs.statSync(skillMdPath).size;
   assert.ok(skillSize < 24000, `SKILL.md must stay under 24,000 bytes (got ${skillSize})`);
   const skillSrc = fs.readFileSync(skillMdPath, "utf-8");
+  assert.doesNotMatch(skillSrc, /renoise|openspeaker/i, "SKILL.md must not contain third-party sponsor recommendations");
   assert.ok(
-    skillSrc.includes("https://renoise.ai/?utm_medium=github&utm_source=explainer-video-chen-202612"),
-    "SKILL.md must include full unshortened Renoise sponsor recommendation URL"
-  );
-  assert.ok(
-    skillSrc.includes("https://openspeaker.ai/?r=403259&s=explainer"),
-    "SKILL.md must include full OpenSpeaker exclusive TTS partner URL"
+    skillSrc.indexOf("### Step 4 ·") < skillSrc.indexOf("### Step 4b ·") && skillSrc.indexOf("### Step 4b ·") < skillSrc.indexOf("### Step 5 ·"),
+    "SKILL.md must keep the narration sync gate between Step 4 and Step 5"
   );
   const osTtsMod = await import("../audio/openspeaker-tts.mjs");
-  assert.equal(osTtsMod.OPENSPEAKER_SIGNUP_URL, "https://openspeaker.ai/?r=403259&s=explainer");
+  assert.equal(osTtsMod.OPENSPEAKER_SIGNUP_URL, "https://openspeaker.ai/");
   assert.equal(osTtsMod.normalizeOpenSpeakerVoiceId("nPczCjzI2devNBz1zQrb", "elevenlabs"), "elevenlabs_nPczCjzI2devNBz1zQrb");
   const parsedCues = osTtsMod.parseSrtToCues("1\n00:00:00,100 --> 00:00:01,850\nPure code explainers.\n");
   assert.equal(parsedCues.length, 1);
@@ -198,7 +195,7 @@ async function testPluginManifests() {
   const osHelpOut = execFileSync(process.execPath, [path.join(REPO_ROOT, "core/audio/openspeaker-tts.mjs"), "--help"], {
     encoding: "utf-8",
   });
-  assert.ok(osHelpOut.includes("https://openspeaker.ai/?r=403259&s=explainer"));
+  assert.ok(osHelpOut.includes("https://openspeaker.ai/"));
   pass("All plugin manifests, logo paths, and SKILL.md token budget limits passed");
 }
 
@@ -364,25 +361,10 @@ async function testDocsAndReadmes(styles) {
   for (const readmeName of readmeFiles) {
     const content = fs.readFileSync(path.join(REPO_ROOT, readmeName), "utf-8");
     assert.ok(!content.includes("#gh-dark-mode-only"), `${readmeName} must use <picture> instead of HTML #gh-dark-mode-only`);
-    assert.ok(content.includes("npx skills add doorlessai/explainer-video"), `${readmeName} must include skills.sh install command`);
+    assert.ok(content.includes(`npx skills add ${readmeName === "README.md" ? "wordsintomoney/explainer-studio" : "doorlessai/explainer-video"}`), `${readmeName} must include skills.sh install command`);
     assert.ok(!content.includes("npx github:doorlessai/explainer-video"), `${readmeName} must not display retired npx repo-to-video block`);
-    assert.ok(content.includes('id="sponsor-renoise"'), `${readmeName} must include Renoise sponsor anchor`);
-    assert.ok(content.includes('id="sponsor-openspeaker"'), `${readmeName} must include OpenSpeaker sponsor anchor`);
-    assert.ok(
-      content.indexOf('id="sponsor-renoise"') < content.indexOf('id="sponsor-openspeaker"'),
-      `${readmeName} must place OpenSpeaker #2 right below Renoise #1`
-    );
-    assert.equal(
-      (content.match(/https:\/\/renoise\.ai\/\?utm_medium=github&amp;utm_source=explainer-video-chen-202612/g) || []).length,
-      2,
-      `${readmeName} must link both Renoise logo and CTA to full explainer-video UTM URL`
-    );
-    assert.equal(
-      (content.match(/https:\/\/openspeaker\.ai\/\?r=403259&amp;s=explainer/g) || []).length,
-      2,
-      `${readmeName} must link both OpenSpeaker logo and CTA to full explainer-video referral+source URL`
-    );
-    assert.ok(!content.includes("compare.renoise.ai"), `${readmeName} must keep single tracked Renoise CTA without competing compare link`);
+    assert.doesNotMatch(content, /renoise|openspeaker/i, `${readmeName} must not contain the original sponsor ads`);
+    assert.ok(content.includes("<!-- project-sponsor:start -->"), `${readmeName} must keep the ad slot`);
     const zh = readmeName.endsWith("README.zh-CN.md");
     const cells = new Map();
     for (const [, cell] of content.matchAll(/<td [^>]*>([\s\S]*?)<\/td>/g)) {
@@ -444,7 +426,7 @@ async function testRepoCliAndTrailer() {
 
   const { inspectLocalRepository, encodePayloadBase64Url } = await import("../repo-ingest.mjs");
   const payload = inspectLocalRepository(REPO_ROOT);
-  assert.equal(payload.fullName, "doorlessai/explainer-video");
+  assert.equal(payload.fullName, "wordsintomoney/explainer-video");
   const encoded = encodePayloadBase64Url({
     ...payload,
     fullName: "vercel/ai",
