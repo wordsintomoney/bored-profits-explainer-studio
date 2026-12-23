@@ -2,7 +2,7 @@
 
 [🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · **🇫🇷 FR** · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
-# Explainer Video
+# Bored Profits Explainer Studio
 
 **Recréez le style de 100+ chaînes YouTube de référence en 3D et en animation, tout en code, avec 0 $ de frais de génération par IA.**
 
@@ -32,13 +32,13 @@ De Vox, Kurzgesagt et Fern à 3Blue1Brown, LEMMiNO et Branch Education, explorez
 
 ---
 
-## Why Explainer Video?
+## Why Bored Profits Explainer Studio?
 
 | Approach | Text & Data Accuracy | Cost per Video | Effort & Style Library |
 | :--- | :--- | :--- | :--- |
 | **AI Video Models** (Sora / Runway / Kling) | Garbled text, hallucinated numbers & charts | $5 – $30 / video (gacha retries) | Unpredictable look; changing 1 word means re-rolling |
 | **Coding from Scratch** (Remotion / Manim) | Crisp programmatic text | $0 | Hours of manual scene & camera scaffolding |
-| **Explainer Video (This Skill)** | **Crisp 1080p 3D & Canvas + auto overlap QA** | **$0 API bills** | **1 prompt picks from 100+ battle-tested YouTube channel styles** |
+| **Bored Profits Explainer Studio (This Skill)** | **Crisp 1080p 3D & Canvas + auto overlap QA** | **$0 API bills** | **1 prompt picks from 100+ battle-tested YouTube channel styles** |
 
 ---
 
@@ -150,7 +150,7 @@ Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, an
 Envoyez ce message à votre agent :
 
 ```text
-Installe https://github.com/wordsintomoney/bored-profits-explainer-studio : clone le dépôt, lance npm install, connecte skills/explainer-video et lis SKILL.md.
+Installe https://github.com/wordsintomoney/bored-profits-explainer-studio : clone le dépôt, lance npm install, connecte skills/bored-profits-explainer-studio et lis SKILL.md.
 ```
 
 Ou installez en une commande via [skills.sh](https://skills.sh) :
@@ -164,13 +164,13 @@ npx skills add wordsintomoney/bored-profits-explainer-studio
 **Vidéo explicative YouTube 3D & animation :**
 
 ```text
-Avec explainer-video, crée un film 16:9 de 25 secondes dans le style wealth-scale-skyscraper comparant 1 M$ et 1 Md$ en hauteur physique, avec voix off, sous-titres et export MP4 1080p.
+Avec bored-profits-explainer-studio, crée un film 16:9 de 25 secondes dans le style wealth-scale-skyscraper comparant 1 M$ et 1 Md$ en hauteur physique, avec voix off, sous-titres et export MP4 1080p.
 ```
 
 **Film de lancement produit / projet 3D :**
 
 ```text
-Avec explainer-video, analyse les points forts de mon projet et réalise un film de lancement 3D de 20 secondes en 16:9 dans le style saas-spatial-tour ou macbook-3d-showcase, exporté en MP4 1080p.
+Avec bored-profits-explainer-studio, analyse les points forts de mon projet et réalise un film de lancement 3D de 20 secondes en 16:9 dans le style saas-spatial-tour ou macbook-3d-showcase, exporté en MP4 1080p.
 ```
 
 <details>
@@ -189,10 +189,10 @@ npm install
 agy plugin install .
 
 # Claude Code
-ln -s "$PWD/skills/explainer-video" ~/.claude/skills/explainer-video
+ln -s "$PWD/skills/bored-profits-explainer-studio" ~/.claude/skills/bored-profits-explainer-studio
 
 # OpenAI Codex / Cursor
-ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
+ln -s "$PWD/skills/bored-profits-explainer-studio" ~/.codex/skills/bored-profits-explainer-studio
 ```
 
 </details>
@@ -1289,7 +1289,7 @@ Yes — MIT open-source with zero subscriptions. Every frame renders determinist
 <details open>
 <summary><b>How does it compare to AI video models (Sora/Runway) or Remotion/Manim?</b></summary>
 
-**AI video models** garble text, hallucinate numbers, and charge per retry. **Remotion & Manim** require building scenes from scratch. **`explainer-video`** equips your coding agent with 132 art-directed 3D & editorial worlds plus automated `readcheck` overlap QA — crisp typography, accurate data, and instant re-renders.
+**AI video models** garble text, hallucinate numbers, and charge per retry. **Remotion & Manim** require building scenes from scratch. **`bored-profits-explainer-studio`** equips your coding agent with 132 art-directed 3D & editorial worlds plus automated `readcheck` overlap QA — crisp typography, accurate data, and instant re-renders.
 
 </details>
 

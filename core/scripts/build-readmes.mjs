@@ -17,7 +17,7 @@ const REPO_ROOT = path.resolve(__dirname, "../..");
 const PAGES_ASSET_BASE = "https://doorlessai.github.io/explainer-video";
 
 const INSTALL_SLUG = "wordsintomoney/bored-profits-explainer-studio";
-const EDITION_INTRO = `# Explainer Studio, Cambridge Jenkins IV's edition
+const EDITION_INTRO = `# Bored Profits Explainer Studio, Cambridge Jenkins IV's edition
 This is my version of explainer-video by Crazy Mei (https://github.com/doorlessai/explainer-video), released under the MIT license. My edition adds a mandatory narration sync check so the voice always lines up with the scenes. FREE to use and share.
 The visual styles are inspired by the named YouTube channels. Neither I nor this project is affiliated with or endorsed by those channels.
 
@@ -159,7 +159,7 @@ function buildLocaleReadme(locale, styles, stations) {
 
 ${buildLangBar(locale)}
 
-# Explainer Video
+# Bored Profits Explainer Studio
 
 **${pack.studioLead}**
 
@@ -241,10 +241,10 @@ npm install
 agy plugin install .
 
 # Claude Code
-ln -s "$PWD/skills/explainer-video" ~/.claude/skills/explainer-video
+ln -s "$PWD/skills/bored-profits-explainer-studio" ~/.claude/skills/bored-profits-explainer-studio
 
 # OpenAI Codex / Cursor
-ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
+ln -s "$PWD/skills/bored-profits-explainer-studio" ~/.codex/skills/bored-profits-explainer-studio
 \`\`\`
 
 </details>

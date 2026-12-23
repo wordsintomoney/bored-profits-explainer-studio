@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // explainer-video · scripts/build-catalog.mjs
-// Generates `styles/INDEX.md` and `skills/explainer-video/references/style-catalog.md`
+// Generates `styles/INDEX.md` and `skills/bored-profits-explainer-studio/references/style-catalog.md`
 // from `styles/<id>/style.json`.
 
 import fs from "node:fs";
@@ -69,9 +69,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   }
 
   fs.writeFileSync(path.join(REPO_ROOT, "styles/INDEX.md"), indexMd, "utf-8");
-  fs.mkdirSync(path.join(REPO_ROOT, "skills/explainer-video/references"), { recursive: true });
+  fs.mkdirSync(path.join(REPO_ROOT, "skills/bored-profits-explainer-studio/references"), { recursive: true });
   fs.writeFileSync(
-    path.join(REPO_ROOT, "skills/explainer-video/references/style-catalog.md"),
+    path.join(REPO_ROOT, "skills/bored-profits-explainer-studio/references/style-catalog.md"),
     indexMd.replace(/\(\.\//g, "(../../../styles/").replace(/\]\(([a-z0-9-]+)\/STYLE\.md\)/g, "](../../../styles/$1/STYLE.md)"),
     "utf-8"
   );

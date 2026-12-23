@@ -49,7 +49,7 @@ function createCoverViewer() {
     }
     if(field.value!==text)return;
     get('cover-result').textContent=ok
-      ? (zh?'已复制。粘贴到装有 explainer-video 的对话里，附上脚本或视频即可。':'Copied. Paste in a chat with explainer-video and attach your script or video.')
+      ? (zh?'已复制。粘贴到装有 bored-profits-explainer-studio 的对话里，附上脚本或视频即可。':'Copied. Paste in a chat with bored-profits-explainer-studio and attach your script or video.')
       : (zh?'指令已选中，请手动复制。':'Prompt selected. Copy the text manually.');
   };
   try { roomy = localStorage.getItem('ev.gallery.covers') === 'large'; } catch {}

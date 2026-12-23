@@ -1448,16 +1448,16 @@ ${hreflangs}
 
     function promptFor(s, aspect = "16:9") {
       const map = {
-        "zh-CN": \`用 explainer-video 的 \${s.id}（\${s.titleZh}）风格做一支 \${aspect} 视频，主题：\${s.demoTitleZh}\`,
-        ja: \`explainer-video の \${s.id}（\${s.titleEn}）スタイルで \${aspect} 動画を作成：\${s.demoTitleEn}\`,
-        ko: \`explainer-video의 \${s.id} (\${s.titleEn}) 스타일로 \${aspect} 영상을 제작해 줘: \${s.demoTitleEn}\`,
-        fr: \`Avec explainer-video, crée une vidéo \${aspect} dans le style \${s.id} (\${s.titleEn}) sur : \${s.demoTitleEn}\`,
-        "pt-BR": \`Usando explainer-video, crie um vídeo \${aspect} no estilo \${s.id} (\${s.titleEn}) sobre: \${s.demoTitleEn}\`,
-        tr: \`explainer-video ile \${s.id} (\${s.titleEn}) stilinde \${aspect} bir video oluştur: \${s.demoTitleEn}\`,
-        id: \`Gunakan explainer-video untuk membuat video \${aspect} dengan gaya \${s.id} (\${s.titleEn}) tentang: \${s.demoTitleEn}\`,
-        es: \`Usando explainer-video, crea un video \${aspect} con el estilo \${s.id} (\${s.titleEn}) sobre: \${s.demoTitleEn}\`,
+        "zh-CN": \`用 bored-profits-explainer-studio 的 \${s.id}（\${s.titleZh}）风格做一支 \${aspect} 视频，主题：\${s.demoTitleZh}\`,
+        ja: \`bored-profits-explainer-studio の \${s.id}（\${s.titleEn}）スタイルで \${aspect} 動画を作成：\${s.demoTitleEn}\`,
+        ko: \`bored-profits-explainer-studio의 \${s.id} (\${s.titleEn}) 스타일로 \${aspect} 영상을 제작해 줘: \${s.demoTitleEn}\`,
+        fr: \`Avec bored-profits-explainer-studio, crée une vidéo \${aspect} dans le style \${s.id} (\${s.titleEn}) sur : \${s.demoTitleEn}\`,
+        "pt-BR": \`Usando bored-profits-explainer-studio, crie um vídeo \${aspect} no estilo \${s.id} (\${s.titleEn}) sobre: \${s.demoTitleEn}\`,
+        tr: \`bored-profits-explainer-studio ile \${s.id} (\${s.titleEn}) stilinde \${aspect} bir video oluştur: \${s.demoTitleEn}\`,
+        id: \`Gunakan bored-profits-explainer-studio untuk membuat video \${aspect} dengan gaya \${s.id} (\${s.titleEn}) tentang: \${s.demoTitleEn}\`,
+        es: \`Usando bored-profits-explainer-studio, crea un video \${aspect} con el estilo \${s.id} (\${s.titleEn}) sobre: \${s.demoTitleEn}\`,
       };
-      return map[state.lang] || \`Using explainer-video, create a \${aspect} video in the \${s.titleEn} (\${s.id}) style about: \${s.demoTitleEn}\`;
+      return map[state.lang] || \`Using bored-profits-explainer-studio, create a \${aspect} video in the \${s.titleEn} (\${s.id}) style about: \${s.demoTitleEn}\`;
     }
 
     function syncHeroStage() {

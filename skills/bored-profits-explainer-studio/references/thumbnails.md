@@ -15,12 +15,12 @@ Find the full checkout at `../../..` from this file or at `$HOME/.cache/doorless
 Run from the repository root, using a fresh output directory each time. All assets are local. Each render writes A/B/C SVG, a contact page, five hook options and evidence, a reusable project, and an optional artwork prompt. Add `--jpeg` on macOS with Swift and WebKit for three JPGs. Other platforms can use the editor's JPG button. SVG typography uses system fonts, so deliver checked JPGs for pixel consistency.
 
 ```sh
-node skills/explainer-video/scripts/thumbnail.mjs --reference 014 --topic "Recovering deleted files" --hooks hooks.json --image clean.jpg --out covers/new-story
-node skills/explainer-video/scripts/thumbnail.mjs --case 046 --mode art --out covers/vault
-node skills/explainer-video/scripts/thumbnail.mjs --case blackhole-glsl --out covers/blackhole
-node skills/explainer-video/scripts/thumbnail.mjs --brief brief.json --video demo.mp4 --at 1.2,4.5,8 --out covers/frames
-node skills/explainer-video/scripts/thumbnail.mjs --brief brief.json --image clean.png --out covers/painted
-node skills/explainer-video/scripts/thumbnail.mjs --project covers/painted/project.json --vertical --out covers/vertical
+node skills/bored-profits-explainer-studio/scripts/thumbnail.mjs --reference 014 --topic "Recovering deleted files" --hooks hooks.json --image clean.jpg --out covers/new-story
+node skills/bored-profits-explainer-studio/scripts/thumbnail.mjs --case 046 --mode art --out covers/vault
+node skills/bored-profits-explainer-studio/scripts/thumbnail.mjs --case blackhole-glsl --out covers/blackhole
+node skills/bored-profits-explainer-studio/scripts/thumbnail.mjs --brief brief.json --video demo.mp4 --at 1.2,4.5,8 --out covers/frames
+node skills/bored-profits-explainer-studio/scripts/thumbnail.mjs --brief brief.json --image clean.png --out covers/painted
+node skills/bored-profits-explainer-studio/scripts/thumbnail.mjs --project covers/painted/project.json --vertical --out covers/vertical
 ```
 
 For a demonstration without clean artwork, the default command writes only `art-prompt.txt` and `choices.txt`. Supply a clean local image with `--image` to render the design. The gallery and default CLI never substitute demo screenshots. Only use `--mode code` to explicitly inspect drafts made from the original video frames.

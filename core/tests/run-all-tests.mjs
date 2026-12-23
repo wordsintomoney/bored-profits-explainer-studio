@@ -177,7 +177,8 @@ async function testPluginManifests() {
 
   assert.ok(fs.existsSync(path.join(REPO_ROOT, ".claude-plugin/plugin.json")));
   assert.ok(fs.existsSync(path.join(REPO_ROOT, ".cursor-plugin/plugin.json")));
-  const skillMdPath = path.join(REPO_ROOT, "skills/explainer-video/SKILL.md");
+  const skillMdPath = path.join(REPO_ROOT, "skills/bored-profits-explainer-studio/SKILL.md");
+  assert.match(fs.readFileSync(skillMdPath, "utf-8"), /^name: bored-profits-explainer-studio$/m, "Skill name must match its folder");
   const skillSize = fs.statSync(skillMdPath).size;
   assert.ok(skillSize < 24000, `SKILL.md must stay under 24,000 bytes (got ${skillSize})`);
   const skillSrc = fs.readFileSync(skillMdPath, "utf-8");
@@ -327,7 +328,7 @@ async function testDocsAndReadmes(styles) {
   const requiredDocs = [
     ...readmeFiles,
     "styles/INDEX.md",
-    "skills/explainer-video/references/style-catalog.md",
+    "skills/bored-profits-explainer-studio/references/style-catalog.md",
     "docs/index.html",
     "docs/styles-data.js",
     ...styles.map((s) => `docs/demos/${s.id}/index.html`),

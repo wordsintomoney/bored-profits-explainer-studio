@@ -1,4 +1,4 @@
-# Explainer Studio, Cambridge Jenkins IV's edition
+# Bored Profits Explainer Studio, Cambridge Jenkins IV's edition
 This is my version of explainer-video by Crazy Mei (https://github.com/doorlessai/explainer-video), released under the MIT license. My edition adds a mandatory narration sync check so the voice always lines up with the scenes. FREE to use and share.
 The visual styles are inspired by the named YouTube channels. Neither I nor this project is affiliated with or endorsed by those channels.
 
@@ -6,7 +6,7 @@ The visual styles are inspired by the named YouTube channels. Neither I nor this
 
 **🇺🇸 EN** · [🇨🇳 简中](docs/i18n/README.zh-CN.md) · [🇯🇵 日本語](docs/i18n/README.ja.md) · [🇰🇷 한국어](docs/i18n/README.ko.md) · [🇫🇷 FR](docs/i18n/README.fr.md) · [🇧🇷 PT-BR](docs/i18n/README.pt-BR.md) · [🇹🇷 TR](docs/i18n/README.tr.md) · [🇮🇩 ID](docs/i18n/README.id.md) · [🇪🇸 ES](docs/i18n/README.es.md)
 
-# Explainer Video
+# Bored Profits Explainer Studio
 
 **Recreate the visual styles of 100+ viral YouTube channels in pure code — $0 AI video cost.**
 
@@ -36,13 +36,13 @@ The visual styles are inspired by the named YouTube channels. Neither I nor this
 
 ---
 
-## Why Explainer Video?
+## Why Bored Profits Explainer Studio?
 
 | Approach | Text & Data Accuracy | Cost per Video | Effort & Style Library |
 | :--- | :--- | :--- | :--- |
 | **AI Video Models** (Sora / Runway / Kling) | Garbled text, hallucinated numbers & charts | $5 – $30 / video (gacha retries) | Unpredictable look; changing 1 word means re-rolling |
 | **Coding from Scratch** (Remotion / Manim) | Crisp programmatic text | $0 | Hours of manual scene & camera scaffolding |
-| **Explainer Video (This Skill)** | **Crisp 1080p 3D & Canvas + auto overlap QA** | **$0 API bills** | **1 prompt picks from 100+ battle-tested YouTube channel styles** |
+| **Bored Profits Explainer Studio (This Skill)** | **Crisp 1080p 3D & Canvas + auto overlap QA** | **$0 API bills** | **1 prompt picks from 100+ battle-tested YouTube channel styles** |
 
 ---
 
@@ -154,7 +154,7 @@ Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, an
 Send this single prompt to your agent:
 
 ```text
-Help me install https://github.com/wordsintomoney/bored-profits-explainer-studio — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.
+Help me install https://github.com/wordsintomoney/bored-profits-explainer-studio — clone it, run npm install, connect skills/bored-profits-explainer-studio, and read SKILL.md.
 ```
 
 Or install in one command via [skills.sh](https://skills.sh):
@@ -168,13 +168,13 @@ npx skills add wordsintomoney/bored-profits-explainer-studio
 **YouTube 3D & Animation Explainer:**
 
 ```text
-Using explainer-video, create a 25-second 16:9 film in the wealth-scale-skyscraper style comparing $1M vs $1B in physical height, with narration, captions, Foley, and -14 LUFS 1080p MP4 output.
+Using bored-profits-explainer-studio, create a 25-second 16:9 film in the wealth-scale-skyscraper style comparing $1M vs $1B in physical height, with narration, captions, Foley, and -14 LUFS 1080p MP4 output.
 ```
 
 **Developer Product / Open-Source 3D Launch:**
 
 ```text
-Using explainer-video, read the core highlights of my project and direct a 20-second 16:9 3D product launch film in the saas-spatial-tour or macbook-3d-showcase style, export 1080p MP4.
+Using bored-profits-explainer-studio, read the core highlights of my project and direct a 20-second 16:9 3D product launch film in the saas-spatial-tour or macbook-3d-showcase style, export 1080p MP4.
 ```
 
 <details>
@@ -193,10 +193,10 @@ npm install
 agy plugin install .
 
 # Claude Code
-ln -s "$PWD/skills/explainer-video" ~/.claude/skills/explainer-video
+ln -s "$PWD/skills/bored-profits-explainer-studio" ~/.claude/skills/bored-profits-explainer-studio
 
 # OpenAI Codex / Cursor
-ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
+ln -s "$PWD/skills/bored-profits-explainer-studio" ~/.codex/skills/bored-profits-explainer-studio
 ```
 
 </details>
@@ -1293,7 +1293,7 @@ Yes — MIT open-source with zero subscriptions. Every frame renders determinist
 <details open>
 <summary><b>How does it compare to AI video models (Sora/Runway) or Remotion/Manim?</b></summary>
 
-**AI video models** garble text, hallucinate numbers, and charge per retry. **Remotion & Manim** require building scenes from scratch. **`explainer-video`** equips your coding agent with 132 art-directed 3D & editorial worlds plus automated `readcheck` overlap QA — crisp typography, accurate data, and instant re-renders.
+**AI video models** garble text, hallucinate numbers, and charge per retry. **Remotion & Manim** require building scenes from scratch. **`bored-profits-explainer-studio`** equips your coding agent with 132 art-directed 3D & editorial worlds plus automated `readcheck` overlap QA — crisp typography, accurate data, and instant re-renders.
 
 </details>
 

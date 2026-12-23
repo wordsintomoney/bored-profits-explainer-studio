@@ -2,7 +2,7 @@
 
 [🇺🇸 EN](../../README.md) · **🇨🇳 简中** · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
-# Explainer Video
+# Bored Profits Explainer Studio
 
 **用纯代码 1:1 复刻 100+ 爆款 YouTube 3D 与动画频道画风（$0 生图账单）。**
 
@@ -38,7 +38,7 @@
 | :--- | :--- | :--- | :--- |
 | **AI 视频大模型**（Sora / 可灵 / Runway） | 文字、数字与图表经常乱码变形 | $5 – $30 / 条（反复抽卡） | 风格不可控，改一个字要重新生成 |
 | **从零手写代码**（Remotion / Manim） | 文字锐利精准 | $0 | 需自己写几百行场景与镜头代码 |
-| **Explainer Video（本仓库）** | **1080p 纯代码矢量/3D，文字零乱码 + 自动防遮挡质检** | **$0 API 账单** | **1 句提示词直接套用 100+ 成熟油管频道画风** |
+| **Bored Profits Explainer Studio（本仓库）** | **1080p 纯代码矢量/3D，文字零乱码 + 自动防遮挡质检** | **$0 API 账单** | **1 句提示词直接套用 100+ 成熟油管频道画风** |
 
 ---
 
@@ -150,7 +150,7 @@
 复制以下内容直接发给你的 AI 助手：
 
 ```text
-帮我安装 https://github.com/wordsintomoney/bored-profits-explainer-studio ，克隆仓库并执行 npm install，挂载 skills/explainer-video 后读取 SKILL.md。
+帮我安装 https://github.com/wordsintomoney/bored-profits-explainer-studio ，克隆仓库并执行 npm install，挂载 skills/bored-profits-explainer-studio 后读取 SKILL.md。
 ```
 
 或通过 [skills.sh](https://skills.sh) 在终端一行命令安装：
@@ -164,13 +164,13 @@ npx skills add wordsintomoney/bored-profits-explainer-studio
 **场景 A · 油管爆款 3D / 动画科普短片：**
 
 ```text
-用 explainer-video 的 wealth-scale-skyscraper（百万与十亿美元三维高塔）风格做一条 25 秒 16:9 短片，直观对比 100 万与 10 亿美元的物理高度差，包含旁白、同步字幕与拟音混音，导出 1080p MP4。
+用 bored-profits-explainer-studio 的 wealth-scale-skyscraper（百万与十亿美元三维高塔）风格做一条 25 秒 16:9 短片，直观对比 100 万与 10 亿美元的物理高度差，包含旁白、同步字幕与拟音混音，导出 1080p MP4。
 ```
 
 **场景 B · 开发者产品 / 开源项目 3D 发布短片：**
 
 ```text
-用 explainer-video 读取我这个项目的核心亮点，选 saas-spatial-tour 或 macbook-3d-showcase 画风定制拍一条 20 秒 16:9 的 3D 产品发布短片，导出 1080p MP4。
+用 bored-profits-explainer-studio 读取我这个项目的核心亮点，选 saas-spatial-tour 或 macbook-3d-showcase 画风定制拍一条 20 秒 16:9 的 3D 产品发布短片，导出 1080p MP4。
 ```
 
 <details>
@@ -189,10 +189,10 @@ npm install
 agy plugin install .
 
 # Claude Code
-ln -s "$PWD/skills/explainer-video" ~/.claude/skills/explainer-video
+ln -s "$PWD/skills/bored-profits-explainer-studio" ~/.claude/skills/bored-profits-explainer-studio
 
 # OpenAI Codex / Cursor
-ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
+ln -s "$PWD/skills/bored-profits-explainer-studio" ~/.codex/skills/bored-profits-explainer-studio
 ```
 
 </details>
@@ -1289,7 +1289,7 @@ ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
 <details open>
 <summary><b>它和 AI 视频大模型（Sora/可灵）或手写 Remotion/Manim 有什么区别？</b></summary>
 
-**AI 视频模型**遇到价格数字、代码图表与中英排版极易乱码且抽卡昂贵；**Remotion / Manim** 需要从零手写大量脚手架。**`explainer-video`** 直接为 Agent 预置 132 座艺术指导级三维与社论动效世界，自带 `readcheck` 防遮挡质检——文字锐利精准，改词秒级重渲。
+**AI 视频模型**遇到价格数字、代码图表与中英排版极易乱码且抽卡昂贵；**Remotion / Manim** 需要从零手写大量脚手架。**`bored-profits-explainer-studio`** 直接为 Agent 预置 132 座艺术指导级三维与社论动效世界，自带 `readcheck` 防遮挡质检——文字锐利精准，改词秒级重渲。
 
 </details>
 

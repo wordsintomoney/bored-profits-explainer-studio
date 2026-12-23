@@ -1,6 +1,6 @@
 # Dual-Aspect Layout & Readcheck Acceptance Gate
 
-Every video built with `explainer-video` must pass `core/render/readcheck.mjs` before final delivery.
+Every video built with `bored-profits-explainer-studio` must pass `core/render/readcheck.mjs` before final delivery.
 
 ## 1. Safe-Area Coordinates
 `ExplainerStage` exposes `st.W`, `st.H`, `st.isPortrait`, and `st.safe`:

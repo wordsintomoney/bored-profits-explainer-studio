@@ -2,7 +2,7 @@
 
 [🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · **🇰🇷 한국어** · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
-# Explainer Video
+# Bored Profits Explainer Studio
 
 **인기 YouTube 3D 및 애니메이션 채널 100+곳의 스타일을 코드만으로 재현하세요. AI 생성 비용은 $0입니다.**
 
@@ -32,13 +32,13 @@ Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education 등의 스타일�
 
 ---
 
-## 왜 Explainer Video 인가요?
+## 왜 Bored Profits Explainer Studio 인가요?
 
 | 방식 | 텍스트·데이터 정확도 | 영상당 비용 | 작업량 & 스타일 라이브러리 |
 | :--- | :--- | :--- | :--- |
 | **AI 영상 모델** (Sora / Runway / Kling) | 글자 깨짐 및 수치·차트 왜곡 빈번 | $5 – $30 / 회 (반복 뽑기) | 스타일 유지 불가, 수정 시 전체 재생성 |
 | **직접 코딩** (Remotion / Manim) | 선명하고 정확한 텍스트 | $0 | 씬과 카메라 구성을 매번 수백 줄 코딩 |
-| **Explainer Video (본 스킬)** | **1080p 코드 렌더링 + 자동 겹침 QA** | **$0 API 요금** | **프롬프트 1줄로 100+ 검증된 YouTube 화풍 즉시 적용** |
+| **Bored Profits Explainer Studio (본 스킬)** | **1080p 코드 렌더링 + 자동 겹침 QA** | **$0 API 요금** | **프롬프트 1줄로 100+ 검증된 YouTube 화풍 즉시 적용** |
 
 ---
 
@@ -150,7 +150,7 @@ Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, an
 아래 메시지를 에이전트에게 전송하세요:
 
 ```text
-https://github.com/wordsintomoney/bored-profits-explainer-studio 저장소를 클론하고 npm install 실행 후 skills/explainer-video/SKILL.md 를 읽어줘.
+https://github.com/wordsintomoney/bored-profits-explainer-studio 저장소를 클론하고 npm install 실행 후 skills/bored-profits-explainer-studio/SKILL.md 를 읽어줘.
 ```
 
 또는 [skills.sh](https://skills.sh)로 명령어 한 줄 설치:
@@ -164,13 +164,13 @@ npx skills add wordsintomoney/bored-profits-explainer-studio
 **YouTube 3D · 애니메이션 해설 영상:**
 
 ```text
-explainer-video의 wealth-scale-skyscraper 스타일로 100만 달러와 10억 달러의 물리적 높이를 비교하는 25초 16:9 영상을 내레이션, 자막, 효과음과 함께 1080p MP4로 제작해 줘.
+bored-profits-explainer-studio의 wealth-scale-skyscraper 스타일로 100만 달러와 10억 달러의 물리적 높이를 비교하는 25초 16:9 영상을 내레이션, 자막, 효과음과 함께 1080p MP4로 제작해 줘.
 ```
 
 **개발자 제품 · 오픈소스 3D 런칭 영상:**
 
 ```text
-explainer-video로 내 프로젝트의 핵심 특징을 읽고 saas-spatial-tour 또는 macbook-3d-showcase 스타일로 20초 16:9 3D 제품 출시 영상을 1080p MP4로 만들어 줘.
+bored-profits-explainer-studio로 내 프로젝트의 핵심 특징을 읽고 saas-spatial-tour 또는 macbook-3d-showcase 스타일로 20초 16:9 3D 제품 출시 영상을 1080p MP4로 만들어 줘.
 ```
 
 <details>
@@ -189,10 +189,10 @@ npm install
 agy plugin install .
 
 # Claude Code
-ln -s "$PWD/skills/explainer-video" ~/.claude/skills/explainer-video
+ln -s "$PWD/skills/bored-profits-explainer-studio" ~/.claude/skills/bored-profits-explainer-studio
 
 # OpenAI Codex / Cursor
-ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
+ln -s "$PWD/skills/bored-profits-explainer-studio" ~/.codex/skills/bored-profits-explainer-studio
 ```
 
 </details>
@@ -1289,7 +1289,7 @@ Yes — MIT open-source with zero subscriptions. Every frame renders determinist
 <details open>
 <summary><b>How does it compare to AI video models (Sora/Runway) or Remotion/Manim?</b></summary>
 
-**AI video models** garble text, hallucinate numbers, and charge per retry. **Remotion & Manim** require building scenes from scratch. **`explainer-video`** equips your coding agent with 132 art-directed 3D & editorial worlds plus automated `readcheck` overlap QA — crisp typography, accurate data, and instant re-renders.
+**AI video models** garble text, hallucinate numbers, and charge per retry. **Remotion & Manim** require building scenes from scratch. **`bored-profits-explainer-studio`** equips your coding agent with 132 art-directed 3D & editorial worlds plus automated `readcheck` overlap QA — crisp typography, accurate data, and instant re-renders.
 
 </details>
 

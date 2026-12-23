@@ -3,7 +3,7 @@
 ## Unreleased
 
 - Browse 132 thumbnails from the video gallery. Open a full-size example, adapt one of 22 compositions to a new subject, or typeset an image locally in landscape or portrait.
-- Use the [thumbnail workflow](../skills/explainer-video/references/thumbnails.md) to prepare five headline options, clean artwork briefs and editable exports. Ten examples include 17 text-free illustrations.
+- Use the [thumbnail workflow](../skills/bored-profits-explainer-studio/references/thumbnails.md) to prepare five headline options, clean artwork briefs and editable exports. Ten examples include 17 text-free illustrations.
 
 ## [1.0.0] - 2026-12-04
 
@@ -26,5 +26,5 @@
   - Station 08 · High-Tempo Rankings & Simulations (`tier-list-ranking`, `bar-chart-race`, `crowd-simulation`, `kinetic-manifesto`)
 - **Google Antigravity Native Plugin + Cross-Agent Packaging**:
   - `.antigravity-plugin/plugin.json`, `plugin.json`, `mcp_config.json`, and self-contained **Explainer Studio MCP App** (`mcp/server.mjs` + `mcp/studio-app.html`) with `aux_pane` side-panel integration.
-  - Open Agent Skills standard (`skills/explainer-video/SKILL.md`), `.claude-plugin/`, and `.cursor-plugin/` manifests.
+  - Open Agent Skills standard (`skills/bored-profits-explainer-studio/SKILL.md`), `.claude-plugin/`, and `.cursor-plugin/` manifests.
 - **Interactive 60fps GitHub Pages Gallery (`docs/`)** & Light/Dark adaptive bilingual READMEs (`README.md`, `README.zh-CN.md`).
