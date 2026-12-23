@@ -30,6 +30,7 @@ Bored Profits Explainer Studio is Cambridge Jenkins IV's edition of [explainer-v
 - The command-line tool and engine cache folder keep their original names.
 
 ## Updated
+- READMEs, gallery page, sitemap and plugin homepages: pictures, "Watch live" links and site addresses now use this edition's own site, https://wordsintomoney.github.io/bored-profits-explainer-studio/.
 - Translated READMEs and the gallery page: install steps and GitHub links now point to `wordsintomoney/bored-profits-explainer-studio`.
 - All READMEs: the GitHub star badge shows this repo's count.
 - `core/scripts/build-readmes.mjs`: regenerating the READMEs now keeps this edition's introduction and install links.

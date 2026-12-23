@@ -13,7 +13,7 @@ import { LOCALES, SITE_PACKS } from "./i18n-packs.mjs";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "../..");
 const DOCS_DIR = path.join(REPO_ROOT, "docs");
-const SITE_URL = "https://doorlessai.github.io/explainer-video/";
+const SITE_URL = "https://wordsintomoney.github.io/bored-profits-explainer-studio/";
 
 function copyDirRecursive(src, dest) {
   fs.mkdirSync(dest, { recursive: true });

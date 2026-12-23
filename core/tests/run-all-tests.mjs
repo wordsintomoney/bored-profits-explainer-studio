@@ -389,8 +389,8 @@ async function testDocsAndReadmes(styles) {
     assert.ok(srcMatches.length >= 40, `Expected rich visual assets in ${readmeName}`);
     for (const m of srcMatches) {
       const rel = m[1];
-      if (rel.startsWith("https://doorlessai.github.io/explainer-video/")) {
-        const docsRel = rel.slice("https://doorlessai.github.io/explainer-video/".length);
+      if (rel.startsWith("https://wordsintomoney.github.io/bored-profits-explainer-studio/")) {
+        const docsRel = rel.slice("https://wordsintomoney.github.io/bored-profits-explainer-studio/".length);
         const absDocsAsset = path.join(REPO_ROOT, "docs", docsRel);
         assert.ok(fs.existsSync(absDocsAsset) && fs.statSync(absDocsAsset).size > 500, `Missing Pages asset for ${readmeName}: ${docsRel}`);
         continue;

@@ -14,7 +14,7 @@ import { LOCALES, SITE_PACKS, README_PACKS } from "./i18n-packs.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "../..");
-const PAGES_ASSET_BASE = "https://doorlessai.github.io/explainer-video";
+const PAGES_ASSET_BASE = "https://wordsintomoney.github.io/bored-profits-explainer-studio";
 
 const INSTALL_SLUG = "wordsintomoney/bored-profits-explainer-studio";
 const EDITION_INTRO = `# Bored Profits Explainer Studio, Cambridge Jenkins IV's edition
