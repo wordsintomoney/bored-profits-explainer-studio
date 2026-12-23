@@ -1,13 +1,13 @@
 {
   "name": "bored-profits-explainer-studio",
   "version": "4.0.0",
-  "description": "Replicate 100+ iconic YouTube 3D & animation styles from Vox, Kurzgesagt, Fern, 3Blue1Brown and more in pure code at $0 AI generation cost. Choose from 132 deterministic templates across 8 categories, including developer 3D launches, CLI demos and Shorts.",
+  "description": "Replicate 100+ iconic YouTube 3D & animation styles from Vox, Kurzgesagt, Fern, 3Blue1Brown and more in pure code at $0 AI generation cost. Choose from 132 deterministic templates across 8 categories, including developer 3D launches, CLI demos and Shorts. Based on explainer-video by Crazy Mei (https://github.com/doorlessai/explainer-video).",
   "author": {
-    "name": "Crazy Mei (@CrazyKaomei)",
-    "url": "https://github.com/kaomei"
+    "name": "Cambridge Jenkins IV",
+    "url": "https://github.com/wordsintomoney"
   },
-  "homepage": "https://kaomei.github.io/explainer-video/",
-  "repository": "https://github.com/kaomei/explainer-video",
+  "homepage": "https://github.com/wordsintomoney/bored-profits-explainer-studio",
+  "repository": "https://github.com/wordsintomoney/bored-profits-explainer-studio",
   "license": "MIT",
   "skills": "./skills/"
 }

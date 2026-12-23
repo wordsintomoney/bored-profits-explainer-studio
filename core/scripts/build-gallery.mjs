@@ -160,7 +160,7 @@ export function buildGallerySite() {
 }
 
 function buildGalleryHtml(styleCount) {
-  const title = "100+ YouTube 3D & Animation Styles in Pure Code | Explainer Video";
+  const title = "100+ YouTube 3D & Animation Styles in Pure Code | Bored Profits Explainer Studio";
   const description = "Replicate 100+ YouTube 3D & animation styles like Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO and Branch Education. Create 3D launches in pure code at $0 API cost.";
   const hreflangs = LOCALES.map((l) => {
     const url = l.code === "en" ? SITE_URL : `${SITE_URL}?lang=${l.code}`;
@@ -170,7 +170,7 @@ function buildGalleryHtml(styleCount) {
   const jsonLd = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "Explainer Video",
+    name: "Bored Profits Explainer Studio",
     applicationCategory: "MultimediaApplication",
     operatingSystem: "macOS, Linux, Windows",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -198,7 +198,7 @@ ${hreflangs}
   <meta name="description" content="${description}" />
   <meta name="keywords" content="YouTube animation, 3D explainer, Vox style, Kurzgesagt style, Fern, 3Blue1Brown, LEMMiNO, Branch Education, Three.js, Canvas, 3D product launch, Claude Code skill, Codex skill" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Explainer Video" />
+  <meta property="og:site_name" content="Bored Profits Explainer Studio" />
   <meta property="og:title" content="${title}" />
   <meta property="og:description" content="${description}" />
   <meta property="og:url" content="${SITE_URL}" />
@@ -1168,11 +1168,11 @@ ${hreflangs}
 <body>
   <div class="topbar-wrap">
     <header class="topbar">
-      <a class="brand" href="./index.html" aria-label="Explainer Video">
+      <a class="brand" href="./index.html" aria-label="Bored Profits Explainer Studio">
         <span class="brand-mark">
           <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4.5 2.8a1 1 0 0 1 1.52-.85l8 5.2a1 1 0 0 1 0 1.7l-8 5.2A1 1 0 0 1 4.5 13.2V2.8Z"/></svg>
         </span>
-        <span>Explainer Video</span>
+        <span>Bored Profits Explainer Studio</span>
         <span class="brand-tag">MIT · ${styleCount}</span>
       </a>
       <nav id="media-tabs">
@@ -1277,8 +1277,9 @@ ${hreflangs}
   </div>
 
   <footer class="footer">
-    <span>Explainer Video · MIT Open Source · $0 API Cost</span>
+    <span>Bored Profits Explainer Studio · MIT Open Source · $0 API Cost</span>
     <div style="display:flex;gap:18px;">
+      <a href="https://github.com/doorlessai/explainer-video" target="_blank" rel="noopener">Based on explainer-video by Crazy Mei ↗</a>
       <a href="https://github.com/wordsintomoney/bored-profits-explainer-studio" target="_blank" rel="noopener">github.com/wordsintomoney/bored-profits-explainer-studio ↗</a>
     </div>
   </footer>

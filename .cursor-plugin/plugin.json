@@ -2,6 +2,8 @@
   "name": "bored-profits-explainer-studio",
   "displayName": "Bored Profits Explainer Studio",
   "version": "4.0.0",
-  "description": "Replicate 100+ iconic YouTube 3D & animation styles from Vox, Kurzgesagt, Fern, 3Blue1Brown and more in pure code at $0 AI generation cost. Choose from 132 deterministic templates across 8 categories, including developer 3D launches, CLI demos and Shorts.",
-  "skills": ["./skills/bored-profits-explainer-studio"]
+  "description": "Replicate 100+ iconic YouTube 3D & animation styles from Vox, Kurzgesagt, Fern, 3Blue1Brown and more in pure code at $0 AI generation cost. Choose from 132 deterministic templates across 8 categories, including developer 3D launches, CLI demos and Shorts. Based on explainer-video by Crazy Mei (https://github.com/doorlessai/explainer-video).",
+  "skills": [
+    "./skills/bored-profits-explainer-studio"
+  ]
 }

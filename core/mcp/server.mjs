@@ -44,7 +44,7 @@ const TOOLS = [
     name: "open_explainer_studio",
     title: "Open Explainer Studio",
     description:
-      "Browse 100+ YouTube 3D & animation styles and developer 3D launches in Explainer Video Studio. Search 132 deterministic templates, preview palettes, choose 16:9 or 9:16 and start a video prompt.",
+      "Browse 100+ YouTube 3D & animation styles and developer 3D launches in Bored Profits Explainer Studio. Search 132 deterministic templates, preview palettes, choose 16:9 or 9:16 and start a video prompt.",
     inputSchema: {
       type: "object",
       properties: {
@@ -78,7 +78,7 @@ const TOOLS = [
   },
   {
     name: "list_explainer_styles",
-    title: "List Explainer Video Styles",
+    title: "List Bored Profits Explainer Studio Styles",
     description: "Find 100+ YouTube 3D & animation styles and developer launch templates by channel name, @handle, keyword or category.",
     inputSchema: {
       type: "object",
@@ -170,7 +170,7 @@ function handleRequest(msg) {
         resources: [
           {
             uri: APP_URI,
-            name: "Explainer Video Studio",
+            name: "Bored Profits Explainer Studio",
             description: "Explore 100+ YouTube 3D & animation styles and developer launches in pure code at $0 API cost.",
             mimeType: "text/html;profile=mcp-app",
             _meta: { ui: { prefersBorder: false } },

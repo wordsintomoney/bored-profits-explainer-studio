@@ -124,7 +124,7 @@ async function testMcpServer() {
       method: "resources/read",
       params: { uri: "ui://explainer-video/studio.html" },
     });
-    assert.ok(resRead.result.contents[0].text.includes("Explainer Video Studio"));
+    assert.ok(resRead.result.contents[0].text.includes("Bored Profits Explainer Studio"));
 
     const toolCall = await sendAndRecv({
       jsonrpc: "2.0",
@@ -408,6 +408,7 @@ async function testDocsAndReadmes(styles) {
   assert.ok(galleryHtml.includes("npx skills add wordsintomoney/bored-profits-explainer-studio"), "docs/index.html must feature skills.sh CLI install");
   assert.ok(!galleryHtml.includes("npx github:doorlessai/explainer-video"), "docs/index.html must not feature retired npx repo-to-video input");
   assert.doesNotMatch(galleryHtml, /t\.me\/|AveryRunsAI|CrazyKaomei|stickman-video-director/i, "docs/index.html must not contain the original author's social promotion");
+  assert.ok(galleryHtml.includes("Based on explainer-video by Crazy Mei"), "docs/index.html must credit the original author");
   const inlineScripts = [...galleryHtml.matchAll(/<script>([\s\S]*?)<\/script>/g)];
   assert.ok(inlineScripts.length >= 1, "Expected inline script in docs/index.html");
   for (const sm of inlineScripts) {

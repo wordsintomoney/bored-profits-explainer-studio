@@ -8,14 +8,14 @@
   },
   "license": "MIT",
   "author": {
-    "name": "Crazy Mei",
-    "url": "https://github.com/kaomei"
+    "name": "Cambridge Jenkins IV",
+    "url": "https://github.com/wordsintomoney"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/doorlessai/explainer-video.git"
+    "url": "https://github.com/wordsintomoney/bored-profits-explainer-studio.git"
   },
-  "homepage": "https://doorlessai.github.io/explainer-video/",
+  "homepage": "https://github.com/wordsintomoney/bored-profits-explainer-studio",
   "keywords": [
     "explainer-video",
     "motion-graphics",
@@ -51,5 +51,11 @@
   "dependencies": {
     "playwright-core": "^1.50.0",
     "three": "^0.170.0"
-  }
+  },
+  "contributors": [
+    {
+      "name": "Crazy Mei (original author)",
+      "url": "https://github.com/kaomei"
+    }
+  ]
 }
