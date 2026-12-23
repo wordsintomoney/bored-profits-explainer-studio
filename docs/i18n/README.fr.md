@@ -18,7 +18,7 @@
 
 De Vox, Kurzgesagt et Fern à 3Blue1Brown, LEMMiNO et Branch Education, explorez **132 modèles déterministes** en `Three.js`, `WebGL` et `Canvas`. Les développeurs disposent de **32 modèles** pour les lancements en 3D, les démos en ligne de commande et les Shorts. Rendu local en 1080p avec **Claude Code**, **Codex**, **Antigravity** ou **Cursor**.
 
-[Démarrage rapide](#quick-start) · [Guide sur X](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Styles](#styles) · [FAQ](#faq) · [Communauté](#community)
+[Démarrage rapide](#quick-start) · [132 Styles](#styles) · [FAQ](#faq)
 
 [**▶ Voir avec le son & tester 100+ styles en direct ↗**](https://doorlessai.github.io/explainer-video/?lang=fr)
 
@@ -1315,19 +1315,6 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 </details>
 
 ---
-
-<a id="community"></a>
-
-## Communauté & Demandes de Styles
-
-Envie de proposer le style visuel d'une chaîne YouTube ou de montrer votre dernière vidéo ? Rejoignez notre **[Communauté Telegram](https://t.me/explainerskill)** :
-
-- **Proposer un style YouTube** : partagez le lien d'une chaîne ou d'une vidéo de référence — les plus demandées rejoindront le catalogue.
-- **Être mis en avant** : publiez vos créations pour figurer dans ce README et sur [@AveryRunsAI sur X](https://x.com/AveryRunsAI).
-
-🔔 **Suivez [@AveryRunsAI](https://x.com/AveryRunsAI) sur X pour de nouveaux tutoriels, des workflows vidéo 3D et des conseils de croissance YouTube.**
-
-Pour des **animations narratives 2D avec personnages**, découvrez notre projet à **11 000+ ★** [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).
 
 ## License
 

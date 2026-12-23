@@ -18,7 +18,7 @@
 
 涵盖 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education 等频道画风。共 **132 款确定性模板**，含 **32 款开发者 3D 产品发布、命令行演示与 Shorts 模板**。基于 `Three.js`、`WebGL` 和 `Canvas`，可用 **Claude Code**、**Codex**、**Google Antigravity** 或 **Cursor** 在本地导出 1080p 视频。
 
-[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 款风格](#styles) · [常见问题](#faq) · [社区](#community)
+[快速上手](#quick-start) · [132 款风格](#styles) · [常见问题](#faq)
 
 [**▶ 开启声音看完整宣传片 & 在线试玩 100+ 款画风 ↗**](https://doorlessai.github.io/explainer-video/?lang=zh-CN)
 
@@ -1315,19 +1315,6 @@ ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
 </details>
 
 ---
-
-<a id="community"></a>
-
-## 创作者社群与画风许愿
-
-想提名下一个要复刻的 YouTube 频道画风，或展示你做出的成片？欢迎加入 **[Telegram 创作者社群](https://t.me/explainerskill)**：
-
-- **提名新频道画风**：发一个你想复刻的 YouTube 频道或参考视频链接，高票画风优先加入模板库。
-- **作品展示与互推**：晒出你渲染的短片，优秀作品将收录进本仓库主页并在 [X `@AveryRunsAI`](https://x.com/AveryRunsAI) 转发推荐。
-
-🔔 **在 X 上关注 [@AveryRunsAI](https://x.com/AveryRunsAI)，获取最新实操教程、纯代码 3D 视频工作流与频道增长技巧。**
-
-如果需要**角色表演驱动的 2D 火柴人叙事动画**，欢迎查看我们的 **11,000+ ★** 姊妹开源项目 [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director)（[火柴人 TG 群](https://t.me/stickmanskill)）。
 
 ## 许可证
 

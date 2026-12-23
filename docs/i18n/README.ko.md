@@ -18,7 +18,7 @@
 
 Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education 등의 스타일을 제공합니다. `Three.js`, `WebGL`, `Canvas` 기반의 **결정론적 템플릿 132개** 중 **32개**는 개발자용 3D 제품 출시 영상, CLI 데모, 쇼츠용입니다. **Claude Code**, **Codex**, **Antigravity**, **Cursor**로 1080p 영상을 로컬에서 렌더링하세요.
 
-[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2129862667384897708) · [132가지 스타일](#styles) · [FAQ](#faq) · [커뮤니티](#community)
+[빠른 시작](#quick-start) · [132가지 스타일](#styles) · [FAQ](#faq)
 
 [**▶ 사운드 켜고 시청 & 100+ 스타일 라이브 체험 ↗**](https://doorlessai.github.io/explainer-video/?lang=ko)
 
@@ -1315,19 +1315,6 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 </details>
 
 ---
-
-<a id="community"></a>
-
-## 커뮤니티 & 스타일 요청
-
-다음에 추가되길 원하는 YouTube 채널 화풍이 있거나 만든 영상을 공유하고 싶다면 **[Telegram 커뮤니티](https://t.me/explainerskill)** 에 참여하세요:
-
-- **새 스타일 요청**: 원하는 YouTube 채널이나 참고 영상 링크를 올려 주시면 요청이 많은 스타일을 우선 제작합니다.
-- **작품 소개**: 이 스킬로 만든 영상을 공유해 주시면 README와 [X `@AveryRunsAI`](https://x.com/AveryRunsAI) 에 소개해 드립니다.
-
-🔔 **X에서 [@AveryRunsAI](https://x.com/AveryRunsAI)를 팔로우하고 최신 튜토리얼, 3D 영상 제작 워크플로, 채널 성장 팁을 확인하세요.**
-
-캐릭터 중심의 **2D 스틱맨 스토리 애니메이션**은 **11,000+ ★** 자매 프로젝트 [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director)([Stickman Telegram](https://t.me/stickmanskill))를 확인해 보세요.
 
 ## License
 

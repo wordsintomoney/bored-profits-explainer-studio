@@ -402,7 +402,6 @@ export const README_PACKS = {
     studioSub: "132 deterministic `Three.js`, `WebGL` & `Canvas` templates — **100+ inspired by top YouTube explainer channels** (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) plus **32 for SaaS 3D launches, CLI demos & Shorts**. Render crisp 1080p MP4s locally with **Claude Code**, **Codex**, **Google Antigravity** or **Cursor**.",
     watchWithSound: "▶ Watch with Sound & Try 100+ Styles Live ↗",
     nav: ["Browse 100+ Styles Live ↗", "Quick Start", "132 Styles", "FAQ", "Roadmap", "Community"],
-    guideNav: "X Guide",
     whyHeading: "## Why Explainer Video?",
     whyTable: `| Approach | Text & Data Accuracy | Cost per Video | Effort & Style Library |
 | :--- | :--- | :--- | :--- |
@@ -416,7 +415,7 @@ export const README_PACKS = {
     quickIntro: "Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, and **Cursor** — no paid image or video API keys needed.",
     step1Title: "### 1. Install via your coding agent",
     step1Desc: "Send this single prompt to your agent:",
-    installPrompt: `Help me install https://github.com/doorlessai/explainer-video — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.`,
+    installPrompt: `Help me install https://github.com/wordsintomoney/explainer-studio — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.`,
     skillsShDesc: "Or install in one command via [skills.sh](https://skills.sh):",
     step2Title: "### 2. Describe the film you want",
     promptYoutubeLabel: "YouTube 3D & Animation Explainer:",
@@ -457,14 +456,6 @@ export const README_PACKS = {
       [" ", "6,000 Stars", "Visual web timeline — scrub beats, adjust camera curves & export MP4 in the browser"],
       [" ", "10,000 Stars", "Multi-chapter long-form documentary assembly (10–20 min automated pacing)"],
     ],
-    communityHeading: "## Community & Style Requests",
-    communityBody: `Want a specific YouTube channel's visual style added next, or built a video with this skill? Join our **[Telegram Community](https://t.me/explainerskill)**:
-
-- **Request a YouTube Style**: Drop a channel or reference video link + your niche — top community picks get built into the catalog next.
-- **Get Featured**: Share a clip you rendered to get showcased in this README and on [@AveryRunsAI on X](https://x.com/AveryRunsAI).
-
-🔔 **Follow [@AveryRunsAI](https://x.com/AveryRunsAI) on X for step-by-step tutorials, pure-code 3D video workflows, and faceless channel growth tips.**`,
-    sisterText: "Need **character-led 2D stick-figure storytelling** instead of 3D & motion graphics? Explore our **11,000+ ★** sister project [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)).",
     licenseHeading: "## License",
     licenseText: "Released under the [MIT License](LICENSE). Free for personal and commercial use.",
   },
@@ -474,7 +465,6 @@ export const README_PACKS = {
     studioSub: "涵盖 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education 等频道画风。共 **132 款确定性模板**，含 **32 款开发者 3D 产品发布、命令行演示与 Shorts 模板**。基于 `Three.js`、`WebGL` 和 `Canvas`，可用 **Claude Code**、**Codex**、**Google Antigravity** 或 **Cursor** 在本地导出 1080p 视频。",
     watchWithSound: "▶ 开启声音看完整宣传片 & 在线试玩 100+ 款画风 ↗",
     nav: ["在线预览全部画风 ↗", "快速上手", "132 款风格", "常见问题", "路线图", "社区"],
-    guideNav: "X 教程",
     whyHeading: "## 为什么用它？",
     whyTable: `| 方案 | 画面与文字精准度 | 单条成本 | 上手门槛与画风库 |
 | :--- | :--- | :--- | :--- |
@@ -529,14 +519,6 @@ export const README_PACKS = {
       [" ", "6,000 Stars", "可视化网页时间线工作台——浏览器内微调镜头曲线与节拍并直接导出 MP4"],
       [" ", "10,000 Stars", "10～20 分钟多章节中长纪录片全自动编排引擎"],
     ],
-    communityHeading: "## 创作者社群与画风许愿",
-    communityBody: `想提名下一个要复刻的 YouTube 频道画风，或展示你做出的成片？欢迎加入 **[Telegram 创作者社群](https://t.me/explainerskill)**：
-
-- **提名新频道画风**：发一个你想复刻的 YouTube 频道或参考视频链接，高票画风优先加入模板库。
-- **作品展示与互推**：晒出你渲染的短片，优秀作品将收录进本仓库主页并在 [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) 转发推荐。
-
-🔔 **在 X 上关注 [@AveryRunsAI](https://x.com/AveryRunsAI)，获取最新实操教程、纯代码 3D 视频工作流与频道增长技巧。**`,
-    sisterText: "如果需要**角色表演驱动的 2D 火柴人叙事动画**，欢迎查看我们的 **11,000+ ★** 姊妹开源项目 [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director)（[火柴人 TG 群](https://t.me/stickmanskill)）。",
     licenseHeading: "## 许可证",
     licenseText: "基于 [MIT License](LICENSE) 开源，个人与商业项目均可免费自由使用。",
   },
@@ -549,7 +531,6 @@ const EXTRA_README_LOCALES = {
     studioSub: "Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのスタイルに対応。`Three.js`・`WebGL`・`Canvas` で実装した **全 132 種の決定論的テンプレート**には、開発者向けの 3D 製品発表、CLI デモ、ショート動画用の **32 種**も含まれます。**Claude Code**・**Codex**・**Antigravity**・**Cursor** でローカルから 1080p 動画を書き出せます。",
     watchWithSound: "▶ 音声付きで視聴 & 100+ スタイルをライブ体験 ↗",
     nav: ["全スタイルをプレビュー ↗", "クイックスタート", "全132スタイル", "FAQ", "ロードマップ", "コミュニティ"],
-    guideNav: "Xのガイド",
     whyHeading: "## なぜ Explainer Video なのか？",
     whyTable: `| アプローチ | 文字・数値の正確性 | 1本あたりのコスト | 制作工数・スタイル数 |
 | :--- | :--- | :--- | :--- |
@@ -573,14 +554,6 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "すべて **`16:9`**・**`9:16`** 両対応——下のカテゴリーをクリックしてプレビューを展開：",
     faqHeading: "## よくある質問 (FAQ)",
     roadmapHeading: "## ロードマップ",
-    communityHeading: "## コミュニティ & スタイルリクエスト",
-    communityBody: `次に再現してほしい YouTube チャンネルの提案や、本スキルで作成した動画の共有は **[Telegram コミュニティ](https://t.me/explainerskill)** へ：
-
-- **新スタイルをリクエスト**：チャンネルや参考動画の URL を投稿してください。人気のスタイルから順に追加します。
-- **作例として掲載**：制作した動画をシェアすると、本 README や [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) で紹介します。
-
-🔔 **X で [@AveryRunsAI](https://x.com/AveryRunsAI) をフォローして、最新チュートリアル、3D 動画制作ワークフロー、チャンネル成長のコツをチェック。**`,
-    sisterText: "キャラクター主体の **2D 棒人間ストーリー動画**なら、**11,000+ ★** の姉妹スキル [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director)（[Stickman Telegram](https://t.me/stickmanskill)）もご覧ください。",
   },
   ko: {
     studioLead: "인기 YouTube 3D 및 애니메이션 채널 100+곳의 스타일을 코드만으로 재현하세요. AI 생성 비용은 $0입니다.",
@@ -588,7 +561,6 @@ const EXTRA_README_LOCALES = {
     studioSub: "Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education 등의 스타일을 제공합니다. `Three.js`, `WebGL`, `Canvas` 기반의 **결정론적 템플릿 132개** 중 **32개**는 개발자용 3D 제품 출시 영상, CLI 데모, 쇼츠용입니다. **Claude Code**, **Codex**, **Antigravity**, **Cursor**로 1080p 영상을 로컬에서 렌더링하세요.",
     watchWithSound: "▶ 사운드 켜고 시청 & 100+ 스타일 라이브 체험 ↗",
     nav: ["전체 스타일 미리보기 ↗", "빠른 시작", "132가지 스타일", "FAQ", "로드맵", "커뮤니티"],
-    guideNav: "X 가이드",
     whyHeading: "## 왜 Explainer Video 인가요?",
     whyTable: `| 방식 | 텍스트·데이터 정확도 | 영상당 비용 | 작업량 & 스타일 라이브러리 |
 | :--- | :--- | :--- | :--- |
@@ -612,14 +584,6 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "모든 템플릿이 **`16:9`** · **`9:16`** 화면을 네이티브 지원합니다 — 아래 컬렉션을 클릭해 미리보기를 펼쳐 보세요:",
     faqHeading: "## 자주 묻는 질문 (FAQ)",
     roadmapHeading: "## 로드맵",
-    communityHeading: "## 커뮤니티 & 스타일 요청",
-    communityBody: `다음에 추가되길 원하는 YouTube 채널 화풍이 있거나 만든 영상을 공유하고 싶다면 **[Telegram 커뮤니티](https://t.me/explainerskill)** 에 참여하세요:
-
-- **새 스타일 요청**: 원하는 YouTube 채널이나 참고 영상 링크를 올려 주시면 요청이 많은 스타일을 우선 제작합니다.
-- **작품 소개**: 이 스킬로 만든 영상을 공유해 주시면 README와 [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) 에 소개해 드립니다.
-
-🔔 **X에서 [@AveryRunsAI](https://x.com/AveryRunsAI)를 팔로우하고 최신 튜토리얼, 3D 영상 제작 워크플로, 채널 성장 팁을 확인하세요.**`,
-    sisterText: "캐릭터 중심의 **2D 스틱맨 스토리 애니메이션**은 **11,000+ ★** 자매 프로젝트 [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director)([Stickman Telegram](https://t.me/stickmanskill))를 확인해 보세요.",
   },
   fr: {
     studioLead: "Recréez le style de 100+ chaînes YouTube de référence en 3D et en animation, tout en code, avec 0 $ de frais de génération par IA.",
@@ -627,7 +591,6 @@ const EXTRA_README_LOCALES = {
     studioSub: "De Vox, Kurzgesagt et Fern à 3Blue1Brown, LEMMiNO et Branch Education, explorez **132 modèles déterministes** en `Three.js`, `WebGL` et `Canvas`. Les développeurs disposent de **32 modèles** pour les lancements en 3D, les démos en ligne de commande et les Shorts. Rendu local en 1080p avec **Claude Code**, **Codex**, **Antigravity** ou **Cursor**.",
     watchWithSound: "▶ Voir avec le son & tester 100+ styles en direct ↗",
     nav: ["Galerie des Styles ↗", "Démarrage rapide", "132 Styles", "FAQ", "Roadmap", "Communauté"],
-    guideNav: "Guide sur X",
     featuredHeading: "## Styles YouTube Viraux, Recréés en Code",
     featuredQuote: "Les signatures visuelles 3D et motion design des plus grandes chaînes d'explication YouTube — rendues 100 % en code Three.js et Canvas. Cliquez sur un aperçu pour tester en direct et copier le prompt :",
     expandDrawerHint: "Cliquer pour déplier les aperçus",
@@ -645,14 +608,6 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "Chaque modèle s'adapte nativement au **`16:9`** et au **`9:16`** — cliquez sur une collection pour déplier les aperçus :",
     faqHeading: "## FAQ",
     roadmapHeading: "## Roadmap",
-    communityHeading: "## Communauté & Demandes de Styles",
-    communityBody: `Envie de proposer le style visuel d'une chaîne YouTube ou de montrer votre dernière vidéo ? Rejoignez notre **[Communauté Telegram](https://t.me/explainerskill)** :
-
-- **Proposer un style YouTube** : partagez le lien d'une chaîne ou d'une vidéo de référence — les plus demandées rejoindront le catalogue.
-- **Être mis en avant** : publiez vos créations pour figurer dans ce README et sur [@AveryRunsAI sur X](https://x.com/AveryRunsAI).
-
-🔔 **Suivez [@AveryRunsAI](https://x.com/AveryRunsAI) sur X pour de nouveaux tutoriels, des workflows vidéo 3D et des conseils de croissance YouTube.**`,
-    sisterText: "Pour des **animations narratives 2D avec personnages**, découvrez notre projet à **11 000+ ★** [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   "pt-BR": {
     studioLead: "Recrie o estilo de 100+ canais icônicos de 3D e animação do YouTube só com código, a US$ 0 de custo de geração por IA.",
@@ -660,7 +615,6 @@ const EXTRA_README_LOCALES = {
     studioSub: "De Vox, Kurzgesagt e Fern a 3Blue1Brown, LEMMiNO e Branch Education, explore **132 modelos determinísticos** em `Three.js`, `WebGL` e `Canvas`. Há **32 opções para desenvolvedores** criarem lançamentos em 3D, demonstrações de CLI e Shorts. Renderize em 1080p localmente com **Claude Code**, **Codex**, **Antigravity** ou **Cursor**.",
     watchWithSound: "▶ Assistir com som & testar 100+ estilos ao vivo ↗",
     nav: ["Galeria de Estilos ↗", "Início Rápido", "132 Estilos", "FAQ", "Roadmap", "Comunidade"],
-    guideNav: "Guia no X",
     featuredHeading: "## Estilos Virais do YouTube, Recriados em Código",
     featuredQuote: "A estética 3D e motion graphics dos maiores canais explicativos do YouTube — renderizada 100% em Three.js e Canvas. Clique em qualquer prévia para testar ao vivo e copiar o prompt:",
     expandDrawerHint: "Clique para expandir os previews",
@@ -678,14 +632,6 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "Todos os modelos se adaptam nativamente a **`16:9`** e **`9:16`** — clique em uma coleção para expandir as prévias:",
     faqHeading: "## Perguntas Frequentes (FAQ)",
     roadmapHeading: "## Roadmap",
-    communityHeading: "## Comunidade & Pedidos de Estilos",
-    communityBody: `Quer sugerir o estilo visual de um canal do YouTube ou mostrar um vídeo criado com esta skill? Entre na nossa **[Comunidade no Telegram](https://t.me/explainerskill)**:
-
-- **Pedir um estilo**: envie o link de um canal ou vídeo de referência — os mais votados entram primeiro no catálogo.
-- **Aparecer no destaque**: compartilhe seu vídeo para aparecer neste README e no [@AveryRunsAI no X](https://x.com/AveryRunsAI).
-
-🔔 **Siga [@AveryRunsAI](https://x.com/AveryRunsAI) no X para novos tutoriais, fluxos de vídeo 3D em código e dicas de crescimento de canal.**`,
-    sisterText: "Para **animações 2D narrativas com personagens stickman**, conheça nosso projeto com **11.000+ ★** [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   tr: {
     studioLead: "3D ve animasyon alanında 100+ ikonik YouTube kanalının tarzını yalnızca kodla yeniden yaratın. Yapay zekâyla üretim maliyeti $0.",
@@ -693,7 +639,6 @@ const EXTRA_README_LOCALES = {
     studioSub: "Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO ve Branch Education gibi kanallardan ilham alan stilleri keşfedin. `Three.js`, `WebGL` ve `Canvas` tabanlı **132 deterministik şablonun 32’si** geliştiricilere yönelik 3D ürün lansmanları, CLI demoları ve Shorts videoları içindir. **Claude Code**, **Codex**, **Antigravity** veya **Cursor** ile yerel olarak 1080p video oluşturun.",
     watchWithSound: "▶ Sesli izle & 100+ stili canlı dene ↗",
     nav: ["Tüm Stilleri Önizle ↗", "Hızlı Başlangıç", "132 Stil", "SSS", "Yol Haritası", "Topluluk"],
-    guideNav: "X’te Rehber",
     featuredHeading: "## Kodla Yeniden Yaratılan Popüler YouTube Stilleri",
     featuredQuote: "Milyonlarca aboneli YouTube kanallarının imza 3D ve hareketli grafik estetiği — tamamen Three.js ve Canvas koduyla üretildi. Canlı önizleme ve istemi kopyalamak için herhangi bir karta tıklayın:",
     expandDrawerHint: "Önizlemeleri açmak için tıklayın",
@@ -711,14 +656,6 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "Tüm şablonlar **`16:9`** ve **`9:16`** formatlarını doğal destekler — önizlemeleri açmak için bir koleksiyona tıklayın:",
     faqHeading: "## Sıkça Sorulan Sorular (SSS)",
     roadmapHeading: "## Yol Haritası",
-    communityHeading: "## Topluluk & Stil İstekleri",
-    communityBody: `Eklenmesini istediğiniz bir YouTube kanal tarzı mı var veya bu araçla bir video mu ürettiniz? **[Telegram Topluluğumuza](https://t.me/explainerskill)** katılın:
-
-- **Yeni stil iste**: Bir kanal veya referans video bağlantısı paylaşın — en çok istenenler kataloğa eklensin.
-- **Öne çık**: Ürettiğiniz videoyu paylaşın; seçilen çalışmalar bu README'de ve [X'te @AveryRunsAI](https://x.com/AveryRunsAI) hesabında yayınlansın.
-
-🔔 **Yeni eğitimler, 3D video iş akışları ve kanal büyütme ipuçları için X’te [@AveryRunsAI](https://x.com/AveryRunsAI) hesabını takip edin.**`,
-    sisterText: "Karakter odaklı **2D çöp adam hikâye animasyonları** için **11.000+ ★** alan [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)) projemize göz atın.",
   },
   id: {
     studioLead: "Tiru gaya 100+ channel YouTube ikonik di bidang 3D dan animasi hanya dengan kode. Biaya pembuatan gambar dan video dengan AI sebesar $0.",
@@ -726,7 +663,6 @@ const EXTRA_README_LOCALES = {
     studioSub: "Pilih gaya Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education, dan lainnya. Tersedia **132 templat deterministik** berbasis `Three.js`, `WebGL`, dan `Canvas`, termasuk **32 templat untuk pengembang** yang membuat video peluncuran produk 3D, demo CLI, dan Shorts. Render video 1080p secara lokal dengan **Claude Code**, **Codex**, **Antigravity**, atau **Cursor**.",
     watchWithSound: "▶ Tonton dengan suara & coba 100+ gaya langsung ↗",
     nav: ["Lihat Semua Gaya ↗", "Panduan Cepat", "132 Gaya", "FAQ", "Roadmap", "Komunitas"],
-    guideNav: "Panduan di X",
     featuredHeading: "## Gaya YouTube Viral, Dibuat Ulang dengan Kode",
     featuredQuote: "Estetika visual 3D dan motion graphics khas channel explainer terbesar di YouTube — dirender 100% dengan Three.js dan Canvas. Klik kartu mana saja untuk pratinjau langsung dan menyalin prompt:",
     expandDrawerHint: "Klik untuk membuka pratinjau",
@@ -744,14 +680,6 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "Setiap templat mendukung **`16:9`** dan **`9:16`** secara bawaan — klik koleksi di bawah untuk membuka pratinjau:",
     faqHeading: "## Pertanyaan Umum (FAQ)",
     roadmapHeading: "## Roadmap",
-    communityHeading: "## Komunitas & Permintaan Gaya",
-    communityBody: `Ingin mengusulkan gaya visual channel YouTube berikutnya atau memamerkan video hasil render Anda? Gabung ke **[Komunitas Telegram](https://t.me/explainerskill)**:
-
-- **Ajukan Gaya YouTube**: kirim tautan channel atau video referensi — pilihan terbanyak akan segera ditambahkan ke katalog.
-- **Tampil di Showcase**: bagikan klip Anda untuk ditampilkan di README ini dan [@AveryRunsAI di X](https://x.com/AveryRunsAI).
-
-🔔 **Ikuti [@AveryRunsAI](https://x.com/AveryRunsAI) di X untuk tutorial terbaru, alur produksi video 3D, dan tips pertumbuhan channel.**`,
-    sisterText: "Untuk **animasi cerita stickman 2D berkarakter**, lihat proyek **11.000+ ★** kami [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   es: {
     studioLead: "Recrea el estilo de 100+ canales icónicos de 3D y animación de YouTube solo con código, con $0 de coste de generación por IA.",
@@ -759,7 +687,6 @@ const EXTRA_README_LOCALES = {
     studioSub: "Desde Vox, Kurzgesagt y Fern hasta 3Blue1Brown, LEMMiNO y Branch Education, explora **132 plantillas deterministas** en `Three.js`, `WebGL` y `Canvas`. Los desarrolladores disponen de **32 plantillas** para lanzamientos en 3D, demostraciones de CLI y Shorts. Renderiza en 1080p en tu equipo con **Claude Code**, **Codex**, **Antigravity** o **Cursor**.",
     watchWithSound: "▶ Ver con sonido y probar 100+ estilos en vivo ↗",
     nav: ["Ver Todos los Estilos ↗", "Inicio Rápido", "132 Estilos", "FAQ", "Hoja de Ruta", "Comunidad"],
-    guideNav: "Guía en X",
     featuredHeading: "## Estilos Virales de YouTube, Recreados en Código",
     featuredQuote: "La estética 3D y motion graphics de los mayores canales explicativos de YouTube — renderizada 100% en Three.js y Canvas. Haz clic en cualquier tarjeta para previsualizar en vivo y copiar el prompt:",
     expandDrawerHint: "Haz clic para ver las vistas previas",
@@ -777,14 +704,6 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "Cada plantilla se adapta de forma nativa a **`16:9`** y **`9:16`** — haz clic en cualquier colección para desplegar las vistas previas:",
     faqHeading: "## Preguntas Frecuentes (FAQ)",
     roadmapHeading: "## Hoja de Ruta",
-    communityHeading: "## Comunidad y Petición de Estilos",
-    communityBody: `¿Quieres proponer el estilo visual de un canal de YouTube o mostrar tu último vídeo? Únete a nuestra **[Comunidad en Telegram](https://t.me/explainerskill)**:
-
-- **Pedir un estilo**: envía el enlace de un canal o vídeo de referencia y los más votados se sumarán al catálogo.
-- **Salir destacado**: comparte tu vídeo para aparecer en este README y en [@AveryRunsAI en X](https://x.com/AveryRunsAI).
-
-🔔 **Sigue a [@AveryRunsAI](https://x.com/AveryRunsAI) en X para nuevos tutoriales, flujos de trabajo de video 3D y consejos de crecimiento de canal.**`,
-    sisterText: "Si buscas **animaciones narrativas 2D con personajes stickman**, explora nuestro proyecto con **11,000+ ★** [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
 };
 

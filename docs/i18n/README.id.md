@@ -18,7 +18,7 @@
 
 Pilih gaya Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education, dan lainnya. Tersedia **132 templat deterministik** berbasis `Three.js`, `WebGL`, dan `Canvas`, termasuk **32 templat untuk pengembang** yang membuat video peluncuran produk 3D, demo CLI, dan Shorts. Render video 1080p secara lokal dengan **Claude Code**, **Codex**, **Antigravity**, atau **Cursor**.
 
-[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Gaya](#styles) · [FAQ](#faq) · [Komunitas](#community)
+[Panduan Cepat](#quick-start) · [132 Gaya](#styles) · [FAQ](#faq)
 
 [**▶ Tonton dengan suara & coba 100+ gaya langsung ↗**](https://doorlessai.github.io/explainer-video/?lang=id)
 
@@ -1315,19 +1315,6 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 </details>
 
 ---
-
-<a id="community"></a>
-
-## Komunitas & Permintaan Gaya
-
-Ingin mengusulkan gaya visual channel YouTube berikutnya atau memamerkan video hasil render Anda? Gabung ke **[Komunitas Telegram](https://t.me/explainerskill)**:
-
-- **Ajukan Gaya YouTube**: kirim tautan channel atau video referensi — pilihan terbanyak akan segera ditambahkan ke katalog.
-- **Tampil di Showcase**: bagikan klip Anda untuk ditampilkan di README ini dan [@AveryRunsAI di X](https://x.com/AveryRunsAI).
-
-🔔 **Ikuti [@AveryRunsAI](https://x.com/AveryRunsAI) di X untuk tutorial terbaru, alur produksi video 3D, dan tips pertumbuhan channel.**
-
-Untuk **animasi cerita stickman 2D berkarakter**, lihat proyek **11.000+ ★** kami [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).
 
 ## License
 

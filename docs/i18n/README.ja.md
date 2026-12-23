@@ -18,7 +18,7 @@
 
 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのスタイルに対応。`Three.js`・`WebGL`・`Canvas` で実装した **全 132 種の決定論的テンプレート**には、開発者向けの 3D 製品発表、CLI デモ、ショート動画用の **32 種**も含まれます。**Claude Code**・**Codex**・**Antigravity**・**Cursor** でローカルから 1080p 動画を書き出せます。
 
-[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2129862667384897708) · [全132スタイル](#styles) · [FAQ](#faq) · [コミュニティ](#community)
+[クイックスタート](#quick-start) · [全132スタイル](#styles) · [FAQ](#faq)
 
 [**▶ 音声付きで視聴 & 100+ スタイルをライブ体験 ↗**](https://doorlessai.github.io/explainer-video/?lang=ja)
 
@@ -1315,19 +1315,6 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 </details>
 
 ---
-
-<a id="community"></a>
-
-## コミュニティ & スタイルリクエスト
-
-次に再現してほしい YouTube チャンネルの提案や、本スキルで作成した動画の共有は **[Telegram コミュニティ](https://t.me/explainerskill)** へ：
-
-- **新スタイルをリクエスト**：チャンネルや参考動画の URL を投稿してください。人気のスタイルから順に追加します。
-- **作例として掲載**：制作した動画をシェアすると、本 README や [X `@AveryRunsAI`](https://x.com/AveryRunsAI) で紹介します。
-
-🔔 **X で [@AveryRunsAI](https://x.com/AveryRunsAI) をフォローして、最新チュートリアル、3D 動画制作ワークフロー、チャンネル成長のコツをチェック。**
-
-キャラクター主体の **2D 棒人間ストーリー動画**なら、**11,000+ ★** の姉妹スキル [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director)（[Stickman Telegram](https://t.me/stickmanskill)）もご覧ください。
 
 ## License
 

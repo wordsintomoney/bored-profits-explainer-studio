@@ -364,6 +364,7 @@ async function testDocsAndReadmes(styles) {
     assert.ok(content.includes(`npx skills add ${readmeName === "README.md" ? "wordsintomoney/explainer-studio" : "doorlessai/explainer-video"}`), `${readmeName} must include skills.sh install command`);
     assert.ok(!content.includes("npx github:doorlessai/explainer-video"), `${readmeName} must not display retired npx repo-to-video block`);
     assert.doesNotMatch(content, /renoise|openspeaker/i, `${readmeName} must not contain the original sponsor ads`);
+    assert.doesNotMatch(content, /t\.me\/|AveryRunsAI|stickman-video-director|#community/i, `${readmeName} must not contain the original author's social promotion`);
     assert.ok(content.includes("<!-- project-sponsor:start -->"), `${readmeName} must keep the ad slot`);
     const zh = readmeName.endsWith("README.zh-CN.md");
     const cells = new Map();
