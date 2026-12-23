@@ -1,3 +1,7 @@
+# Explainer Studio, Cambridge Jenkins IV's edition
+This is my version of explainer-video by Crazy Mei (https://github.com/doorlessai/explainer-video), released under the MIT license. My edition adds a mandatory narration sync check so the voice always lines up with the scenes. FREE to use and share.
+The visual styles are inspired by the named YouTube channels. Neither I nor this project is affiliated with or endorsed by those channels.
+
 <div align="center">
 
 **🇺🇸 EN** · [🇨🇳 简中](docs/i18n/README.zh-CN.md) · [🇯🇵 日本語](docs/i18n/README.ja.md) · [🇰🇷 한국어](docs/i18n/README.ko.md) · [🇫🇷 FR](docs/i18n/README.fr.md) · [🇧🇷 PT-BR](docs/i18n/README.pt-BR.md) · [🇹🇷 TR](docs/i18n/README.tr.md) · [🇮🇩 ID](docs/i18n/README.id.md) · [🇪🇸 ES](docs/i18n/README.es.md)
@@ -166,13 +170,13 @@ Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, an
 Send this single prompt to your agent:
 
 ```text
-Help me install https://github.com/doorlessai/explainer-video — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.
+Help me install https://github.com/wordsintomoney/explainer-studio — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.
 ```
 
 Or install in one command via [skills.sh](https://skills.sh):
 
 ```bash
-npx skills add doorlessai/explainer-video
+npx skills add wordsintomoney/explainer-studio
 ```
 
 ### 2. Describe the film you want
@@ -194,11 +198,11 @@ Using explainer-video, read the core highlights of my project and direct a 20-se
 
 ```bash
 # One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
-npx skills add doorlessai/explainer-video
+npx skills add wordsintomoney/explainer-studio
 
 # Or manual full-engine clone
-git clone https://github.com/doorlessai/explainer-video.git
-cd explainer-video
+git clone https://github.com/wordsintomoney/explainer-studio.git
+cd explainer-studio
 npm install
 
 # Google Antigravity (loads Skill + Explainer Studio side-pane + director agent)
