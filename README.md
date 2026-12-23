@@ -11,7 +11,7 @@ The visual styles are inspired by the named YouTube channels. Neither I nor this
 **Recreate the visual styles of 100+ viral YouTube channels in pure code — $0 AI video cost.**
 
 <p align="center">
-  <a href="https://github.com/doorlessai/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/doorlessai/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="https://github.com/wordsintomoney/explainer-studio/stargazers"><img src="https://img.shields.io/github/stars/wordsintomoney/explainer-studio?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>

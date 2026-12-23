@@ -7,7 +7,7 @@
 **Recrie o estilo de 100+ canais icônicos de 3D e animação do YouTube só com código, a US$ 0 de custo de geração por IA.**
 
 <p align="center">
-  <a href="https://github.com/doorlessai/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/doorlessai/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="https://github.com/wordsintomoney/explainer-studio/stargazers"><img src="https://img.shields.io/github/stars/wordsintomoney/explainer-studio?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>
@@ -150,13 +150,13 @@ Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, an
 Envie esta mensagem ao seu agente:
 
 ```text
-Instale https://github.com/doorlessai/explainer-video : clone o repositório, rode npm install, conecte skills/explainer-video e leia SKILL.md.
+Instale https://github.com/wordsintomoney/explainer-studio : clone o repositório, rode npm install, conecte skills/explainer-video e leia SKILL.md.
 ```
 
 Ou instale em um comando via [skills.sh](https://skills.sh):
 
 ```bash
-npx skills add doorlessai/explainer-video
+npx skills add wordsintomoney/explainer-studio
 ```
 
 ### 2. Descreva o vídeo em linguagem natural
@@ -178,11 +178,11 @@ Usando explainer-video, leia os destaques do meu projeto e dirija um vídeo 3D d
 
 ```bash
 # One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
-npx skills add doorlessai/explainer-video
+npx skills add wordsintomoney/explainer-studio
 
 # Or manual full-engine clone
-git clone https://github.com/doorlessai/explainer-video.git
-cd explainer-video
+git clone https://github.com/wordsintomoney/explainer-studio.git
+cd explainer-studio
 npm install
 
 # Google Antigravity (loads Skill + Explainer Studio side-pane + director agent)

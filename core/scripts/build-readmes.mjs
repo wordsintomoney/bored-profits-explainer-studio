@@ -16,6 +16,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "../..");
 const PAGES_ASSET_BASE = "https://doorlessai.github.io/explainer-video";
 
+const INSTALL_SLUG = "wordsintomoney/explainer-studio";
 const EDITION_INTRO = `# Explainer Studio, Cambridge Jenkins IV's edition
 This is my version of explainer-video by Crazy Mei (https://github.com/doorlessai/explainer-video), released under the MIT license. My edition adds a mandatory narration sync check so the voice always lines up with the scenes. FREE to use and share.
 The visual styles are inspired by the named YouTube channels. Neither I nor this project is affiliated with or endorsed by those channels.
@@ -100,7 +101,6 @@ function buildLocaleReadme(locale, styles, stations) {
   const sitePack = SITE_PACKS[locale] || SITE_PACKS.en;
   const useZhAssets = locale === "zh-CN";
   const assetLang = useZhAssets ? "zh" : "en";
-  const installSlug = locale === "en" ? "wordsintomoney/explainer-studio" : "doorlessai/explainer-video";
   const repoRel = locale === "en" ? "" : "../../";
   const galleryUrl = locale === "en" ? `${PAGES_ASSET_BASE}/` : `${PAGES_ASSET_BASE}/?lang=${locale}`;
 
@@ -150,7 +150,7 @@ function buildLocaleReadme(locale, styles, stations) {
     .join("\n\n");
 
   const badgesBar = `<p align="center">
-  <a href="https://github.com/doorlessai/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/doorlessai/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="https://github.com/${INSTALL_SLUG}/stargazers"><img src="https://img.shields.io/github/stars/${INSTALL_SLUG}?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
   <a href="${repoRel}LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>`;
@@ -208,7 +208,7 @@ ${pack.installPrompt}
 ${pack.skillsShDesc}
 
 \`\`\`bash
-npx skills add ${installSlug}
+npx skills add ${INSTALL_SLUG}
 \`\`\`
 
 ${pack.step2Title}
@@ -230,11 +230,11 @@ ${pack.launchCreatePrompt}
 
 \`\`\`bash
 # One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
-npx skills add ${installSlug}
+npx skills add ${INSTALL_SLUG}
 
 # Or manual full-engine clone
-git clone https://github.com/${installSlug}.git
-cd ${installSlug.split("/")[1]}
+git clone https://github.com/${INSTALL_SLUG}.git
+cd ${INSTALL_SLUG.split("/")[1]}
 npm install
 
 # Google Antigravity (loads Skill + Explainer Studio side-pane + director agent)
