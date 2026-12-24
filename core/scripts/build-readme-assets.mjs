@@ -230,8 +230,8 @@ async function renderHeroCovers(browser, baseUrl, styles) {
           : "OPEN-SOURCE AGENT SKILL  ·  MIT LICENSE";
       const h1Html =
         lang === "zh"
-          ? `Explainer Video<br/><span style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:${secondary};font-size:44px;">动态影像，由代码书写。</span>`
-          : `Explainer Video<br/><span style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:${secondary};font-size:46px;">Motion graphics, written in code.</span>`;
+          ? `Bored Profits Explainer Studio<br/><span style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:${secondary};font-size:44px;">动态影像，由代码书写。</span>`
+          : `Bored Profits Explainer Studio<br/><span style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:${secondary};font-size:46px;">Motion graphics, written in code.</span>`;
       const lead =
         lang === "zh"
           ? `用纯代码复刻 100+ 爆款 YouTube 3D 与动画频道画风，涵盖 Vox、Kurzgesagt、Fern 等。含开发者 3D 发布模板在内，共 ${styles.length} 款确定性模板，AI 生图与视频生成费用为 $0。`
@@ -256,7 +256,7 @@ async function renderHeroCovers(browser, baseUrl, styles) {
             <div style="color:${mono};font-size:11.5px;font-weight:500;letter-spacing:0.10em;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;margin-bottom:20px;">
               ${eyebrow}
             </div>
-            <div style="color:${text};font-size:52px;font-weight:600;letter-spacing:-0.035em;line-height:1.08;margin-bottom:20px;">
+            <div style="color:${text};font-size:40px;font-weight:600;letter-spacing:-0.035em;line-height:1.08;margin-bottom:20px;">
               ${h1Html}
             </div>
             <div style="color:${secondary};font-size:15.5px;line-height:1.62;font-weight:400;margin-bottom:28px;max-width:520px;">

@@ -25,7 +25,7 @@ Pilih gaya Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education, dan la
 <br/>
 
 <a href="https://wordsintomoney.github.io/bored-profits-explainer-studio/?lang=id">
-  <img src="https://wordsintomoney.github.io/bored-profits-explainer-studio/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
+  <img src="https://wordsintomoney.github.io/bored-profits-explainer-studio/readme/trailer-hero.webp" width="100%" alt="Bored Profits Explainer Studio — Official Launch Trailer" />
 </a>
 
 </div>

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Explainer Video — Raymarched Gargantua Finale</title>
+  <title>Bored Profits Explainer Studio — Raymarched Gargantua Finale</title>
   <style>
     html, body { margin: 0; padding: 0; background: #030308; overflow: hidden; }
   </style>
@@ -16,7 +16,7 @@
   const DUR = 6.2;
   const stage = new ExplainerStage({
     id: "trailer-finale-gargantua",
-    title: "Explainer Video Gargantua Finale",
+    title: "Bored Profits Explainer Studio Gargantua Finale",
     duration: DUR,
     fps: 30,
     bg: "#030308",
@@ -176,7 +176,7 @@
       ctx.stroke();
     }
 
-    // 1. Centerpiece Title ("Explainer Video")
+    // 1. Centerpiece Title ("Bored Profits Explainer Studio")
     const aTitle = Easing.easeOutCubic(clamp((t - 0.08) / 0.68, 0, 1));
     const yTitle = lerp(20, 0, Easing.easeOutQuart(clamp((t - 0.08) / 0.80, 0, 1)));
     if (aTitle > 0.01) {
@@ -184,7 +184,7 @@
       ctx.globalAlpha = aTitle;
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      ctx.font = "700 108px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif";
+      ctx.font = "700 100px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif";
       const sweepX = lerp(420, 1500, clamp((t - 0.12) / 2.6, 0, 1));
       const tg = ctx.createLinearGradient(sweepX - 280, 340, sweepX + 280, 410);
       tg.addColorStop(0, "#F8FAFC");
@@ -194,7 +194,7 @@
       ctx.shadowColor = "rgba(0, 0, 0, 0.95)";
       ctx.shadowBlur = 32;
       ctx.fillStyle = tg;
-      ctx.fillText("Explainer Video", 960, 374 + yTitle);
+      ctx.fillText("Bored Profits Explainer Studio", 960, 374 + yTitle);
       ctx.restore();
     }
 
@@ -217,7 +217,7 @@
     // 3. Live-Typed Bare Terminal Command
     const aCmd = Easing.easeOutCubic(clamp((t - 1.18) / 0.42, 0, 1));
     if (aCmd > 0.01) {
-      const fullCmd = "npx explainer-video vercel/ai";
+      const fullCmd = "npx skills add wordsintomoney/bored-profits-explainer-studio";
       const typedCount = Math.min(fullCmd.length, Math.max(1, Math.floor(((t - 1.20) / 1.30) * fullCmd.length)));
       const shown = fullCmd.slice(0, typedCount);
       const showCursor = t < 2.65 || Math.floor(t * 2.4) % 2 === 0;
@@ -259,7 +259,7 @@
       ctx.font = "600 23px -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif";
       ctx.letterSpacing = "0.04em";
       ctx.fillStyle = "#F1F5F9";
-      ctx.fillText("github.com/doorlessai/explainer-video   ·   MIT Open Source", 960, 960);
+      ctx.fillText("github.com/wordsintomoney/bored-profits-explainer-studio   ·   MIT Open Source", 960, 960);
       ctx.restore();
     }
 

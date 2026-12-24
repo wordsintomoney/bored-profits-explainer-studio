@@ -178,7 +178,7 @@ ${pack.studioSub}
 <br/>
 
 <a href="${galleryUrl}">
-  <img src="${PAGES_ASSET_BASE}/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
+  <img src="${PAGES_ASSET_BASE}/readme/trailer-hero.webp" width="100%" alt="Bored Profits Explainer Studio — Official Launch Trailer" />
 </a>
 
 </div>

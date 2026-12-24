@@ -26,6 +26,7 @@ Bored Profits Explainer Studio is Cambridge Jenkins IV's edition of [explainer-v
 - The skill is now `bored-profits-explainer-studio` instead of `explainer-video`: its folder (`skills/bored-profits-explainer-studio/`), the name in `SKILL.md`, the plugin manifests and every install step and example prompt.
 - README titles: "Explainer Video" is now "Bored Profits Explainer Studio".
 - Gallery page, thumbnail pages and studio panel: "Explainer Video" is now "Bored Profits Explainer Studio". The gallery footer credits Crazy Mei.
+- Launch trailer, README animation, cover images and social sharing image: show the new name. The trailer's last five seconds are a rebuilt ending with this repo's link. The rest of the picture and the soundtrack are the original.
 - Plugin manifests and `package.json`: list Cambridge Jenkins IV as author and link to this repo. Crazy Mei is credited as the original author.
 - The command-line tool and engine cache folder keep their original names.
 
